@@ -1,33 +1,96 @@
 En «overlevelsesguide» for cannabisbrukere
 ==========================================
 
-**Hvordan forholde seg til politi og maktapparatet**
+**Hvordan forholde seg til politi og maktapparat**
 
-**Merk: Under utarbeidelse. Inneholder feil. **
+**Merk: Under utarbeidelse. Kan inneholder feil.**
 
-**TODO: insert disclaimer here**
+
+## Innledning
+
+Loven mot personlig cannabisbruk brytes ofte. I 2013 ble 29 600 nordmenn
+straffet. Av disse hadde 13 800 (ca 47%) narkotikalovbrudd som
+hovedlovbrudd. Og det store flertall av disse gjaldt brudd på
+legemiddelloven for personlig cannabisbruk
+[SSB](https://www.ssb.no/straff/). (Statistikken skiller dessverre ikke
+på type stoff, men vi vet fra andre undersøkelser at cannabis er det
+desidert mest brukte illegale rusmidlet – både i Norge og resten av
+vesten. TODO: kilde).
+
+Undertegnede har i løpet av siste 20 år truffet mange som bryter –
+eller har brutt – cannabisloven regelmessig. Etterhvert har en ganske
+klar trend (mønster) krystallisert seg: Noen har masse problemer med
+politi og rettsvesen (en vesentlig minoritet), mens andre har aldri,
+eller nesten aldri noe problem med loven. Hvorfor? Det er den samme
+loven de bryter; hvorfor rammer den så ulikt? Noe kan forklares utifra
+forskjeller fra politidistrikt til -distrikt, men hovedgrunnen tror jeg
+skyldes forskjeller i hvordan den enkelte ter seg! Så denne guiden er
+ment som et forsøk på å utjevne denne forskjellsbehandlingen. At loven
+skal ramme likt er et meget viktig prinsipp. Cannabisforbudet rammer
+veldig skjevt.
+
+
+## Advarsel / «Disclaimer»
+
+Dette er ikke ment som en oppfordring til å bryte loven, men som hjelp
+til de som allerede gjør det. På generelt grunnlag oppfordrer vi
+selvfølgelig alle til å følge loven. Men vi merker oss at med unntak av
+vegtrafikkloven og økonomisk kriminalitet, er loven mot personlig
+cannabisbruk den straffeloven flest nordmenn bryter [riktig??].
+
+Ikke ta dette som juridisk veiledning. Vi er ikke advokater eller
+jurister, så trenger du juridisk veiledning anbefaler vi å kontakte en
+advokat. Forfatterne er kunnskapsrike om emnet, men er for lekfolk
+å regne.
+
+
+## Ikke godta offerrollen!
+
+
+## Sosial profilering
+
+
+## Hvordan te seg i møte med politi?
+
 
 
 ## Råtekst
 
-Ingen grunn til å innrømme noe i avhør (men ikke lyv!) – du kan ikke tas for falskt vitnesutsagn om deg selv.  Det er politiets oppgave å føre saken – ved å innrømme har du løst saken for dem.
+Ingen grunn til å innrømme noe i avhør (men ikke lyv!) – du kan ikke tas
+for falskt vitneutsagn om deg selv.  Det er politiets oppgave å føre
+saken – ved å innrømme har du løst saken for dem.
 
 
-> Fikk beskjed om at saken ville være "ute av verden" [hvis jeg signerte forelegget].
+> Leslie: Fikk beskjed om at saken ville være "ute av verden" [hvis jeg
+> signerte forelegget].
 
-Du må aldri godta noe som helst som blir tilbudt deg. Dette er vanlige psykologiske triks de bruker for å få en innrømmelse. En sak er aldri ut av verden. Den kan brukt mot deg på subtile måter senere.
+Du må aldri godta noe som helst som blir tilbudt deg. Dette er vanlige
+psykologiske triks de bruker for å få en innrømmelse. En sak er aldri ut
+av verden. Den kan brukt mot deg på subtile måter senere.
 
-Det en politimann uformelt avtaler med deg, vil en annen politimann blåse i. Vi har flere historier om dette, en del grove også.
+Det en politimann uformelt avtaler med deg, vil en annen politimann
+blåse i. Vi har flere historier om dette, en del grove også.
 
-Mistenktsituasjonen er ubehagelig. Både for deg og dem. For deg, fordi du vil ha saken ut av verden fortest mulig. Men også for dem da _tiden tikker mot en henleggelse_. En innrømmelse er det beste du kan gi motparten i norsk juss. Særlig hvis du har gitt den til en politimann.
+Mistenktsituasjonen er ubehagelig. Både for deg og dem. For deg, fordi
+du vil ha saken ut av verden fortest mulig. Men også for dem da _tiden
+tikker mot en henleggelse_. En innrømmelse er det beste du kan gi
+motparten i norsk juss. Særlig hvis du har gitt den til en politimann.
 
-Du må ALDRI hjelpe dem med noe som helst. Det er faktisk jobben deres å oppklare saken – ikke din. Du kan kun komme i problem ved å gi falsk vitnesbyrd om andre, ikke om deg selv.
+Du må ALDRI hjelpe dem med noe som helst. Det er faktisk jobben deres
+å oppklare saken – ikke din. Du kan kun komme i problem ved å gi falsk
+vitnesbyrd om andre, ikke om deg selv.
 
 
-***
+**
 
-Vær skeptisk til å inngå avtaler med politiet om straffereduksjon, o.l. Det er dommeren som bestemmer straffen, ikke politiet! Poltiet kan selvsagt legge press på dommeren og be om lavere straff siden du har sammarbeidet, men kan ikke garantere å innfri sin del av avtalen. Skal du gjøre avtaler, gjør de skriftlig og kjør de igjennom en advokat.
+Vær skeptisk til å inngå avtaler med politiet om straffereduksjon, o.l.
+Det er dommeren som bestemmer straffen, ikke politiet! Politiet kan
+selvsagt legge press på dommeren og be om lavere straff siden du har
+samarbeidet, men kan ikke garantere å innfri sin del av avtalen. Skal
+du gjøre avtaler, gjør de skriftlig og kjør de igjennom en advokat.
 
-Skaff din egen advokat hvis du trenger det. Ikke – jeg gjentar, ikke – ta advokaten politiet utnevner for deg.
+Skaff din egen advokat hvis du trenger det. Ikke – jeg gjentar, ikke
+– ta advokaten politiet utnevner for deg.
 
-Ikke stol på hva politiet sier i et avhør. De har ikke lov til å lyve, men gjør dessverre det.
+Ikke stol på hva politiet sier i et avhør. De har ikke lov til å lyve,
+men gjør dessverre det.
