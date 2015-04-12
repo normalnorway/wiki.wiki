@@ -1,6 +1,8 @@
 En «overlevelsesguide» for cannabisbrukere
 ==========================================
 
+Send dine spørsmål til <mailto:post@normal.no>.
+
 **Hvordan forholde seg til politi og maktapparat**
 
 **Merk: Under utarbeidelse. Kan inneholder feil.**
