@@ -14,9 +14,9 @@ Loven mot personlig cannabisbruk brytes ofte. I 2013 ble 29 600 nordmenn
 straffet. Av disse hadde 13 800 (ca 47%) narkotikalovbrudd som
 hovedlovbrudd. Og det store flertall av disse gjaldt brudd på
 legemiddelloven for personlig cannabisbruk
-[SSB](https://www.ssb.no/straff/). (Statistikken skiller dessverre ikke
-på type stoff, men vi vet fra andre undersøkelser at cannabis er det
-desidert mest brukte illegale rusmidlet – både i Norge og resten av
+(Kilde: [SSB](https://www.ssb.no/straff/)). (Statistikken skiller dessverre
+ikke på type stoff, men vi vet fra andre undersøkelser at cannabis er
+det desidert mest brukte illegale rusmidlet – både i Norge og resten av
 vesten. TODO: kilde).
 
 Undertegnede har i løpet av siste 20 år truffet mange som bryter –
