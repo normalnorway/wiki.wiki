@@ -92,7 +92,7 @@ När Daniel var 23 år gammal drabbades han av utbrändhet och sömnsvårigheter
 
 ***
 
-#### Føler jeg ikke blir tatt hensyn til i møte med psykiatrien.
+### Føler jeg ikke blir tatt hensyn til i møte med psykiatrien.
 
 Rappet fra denne tråden på Norsk Freak Forum:
 http://freak.no/forum/showthread.php?t=279725
