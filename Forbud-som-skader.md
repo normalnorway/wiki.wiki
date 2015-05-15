@@ -13,9 +13,9 @@ historie er det et lite, men betydningsfullt bidrag.
 Ønsker du å dele din historie kan det gjøres på flere måter:
 
 * Send den til post@normal.no
-* eller send den til oss på Facebook
-* eller lim den inn på denne siden (minst jobb for oss!)
-* eller send den via anonym chat.
+* eller send den til oss på [Facebook](https://www.facebook.com/NormalNorway)
+* eller [rediger denne siden direkte](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader/_edit)) (minst jobb for oss!)
+* eller send den via anonym chat. TODO!
 
 
 ## Historier
@@ -57,3 +57,33 @@ Rundt juletider jobbet jeg mye med meg selv, jeg kuttet ut hasj i en
 lang periode og endelig er hverken rus eller depresjon et problem.
 
 ***
+
+### En cannabisbrukers bekjennelse
+
+Grunnet mye mobbing på skolen og en ALS-syk far som døde, slet jeg med sterk angst og depresjon. Det var mengder med sykehusbesøk og like mange forskjellige diagnoser. Uforståelig for en ung jente. Sammen med venner begynte jeg å eksperimentere med marihuana. Det fikk meg til å slappe av og finne roen. Jeg brukte marihuana i skjul. Når jeg røykte og fikk muligheten til å unngå alle medisinene de puttet i meg, avtok hallusinasjonene og depresjonene.
+
+Innen jeg fylte tyve år hadde jeg fått et veldig negativt forhold til psykiatrien og hjelpeapparatet. Tilliten var brutt ned og jeg prøvde å distansere meg fra psykiatrien ved å takke nei til mer medisin/legalt dop og valgte å heller selvmedisinere meg med cannabis.
+
+Les hele historien her:
+http://blogg.normal.no/2014/04/en-cannabisbrukers-bekjennelse/
+
+***
+
+Fire (svenske) historier om medisinsk bruk og hvordan myndighetene slår ned på dette. [Hentet fra Magnus Callmyrs blogg](http://www.magnuscallmyr.se/2015/02/17/effekter-av-var-repressiva-narkotikapolitik/).
+Under finner du korte utdrag.
+
+### Jens, 37 år
+
+För ca 10 år sedan tog Jens kontakt med sjukvården för att få hjälp med ångest och depression. Han fick flera läkemedel och sedan samtalsstöd, men han upplevde att läkemedlen snarare gjorde honom sämre än bättre. ... Jens valde då för ca fem sex år sedan att testa att använda cannabis och beskriver själv resultaten med orden ”Jag sov som ett barn och jag hade ingen ångest eller oro alls. Depressionen försvann och min drivkraft kom tillbaka”. ... Sedan så förändrades allt, för snart ett år sedan stormade tre civilklädda poliser in hemma hos honom. Jens har därefter blivit sjukskriven.
+
+### Urban, 39 år, tidligare polis
+
+Under en längre tid hade han fått hjälp från samhället med att medicinera med läkemedel mot depression, sömnproblem samt ADHD. När det inte var tillräckligt självmedicinerade han med alkohol. ... Urban erfor även att cannabis fungerade bättre än morfin som smärtlindring efter hans diskbråck-operation. ... I januari 2015 stoppades Urban av de forna kollegorna som kom med 3 civilpolisbilar för att gripa honom. ... Det ledde till att Urban stämplas som kriminell, förlorar körkortet, förlorar jobbet, måste sälja huset och har fått problem med umgänget med sina barn på grund av mammans åsikter om cannabis, samt att han står utan medicinering som han upplever fungerar.
+
+### David, 38 år
+
+David har under många år lidit av ADHD, migrän, sömnsvårigheter och psoriasis. Som så många andra fick han diverse läkemedel men upplevde inte tillfredsställande resultat. Efter att ha läst på om att cannabis kan ha positiva effekter på den problematik han har valde han att prova cannabisolja. En dag när David kommer hem väntade en civil polisbil utanför huset, etter tips med ursprung i Davids f d sambo. David tvingades till integritetskränkande urinprov och satt anhållen i två dygn. Nu står David åtalad för narkotikabrott och väntar rättegång. Han fråntogs, med socialtjänstens hjälp, umgänget med sina barn.
+
+### Daniel
+
+När Daniel var 23 år gammal drabbades han av utbrändhet och sömnsvårigheter i kombination med en viss tids psykisk ohälsa i form av depression och ångest, vilket ledde till sjukskrivningar. Efter att ha skaffat sig kunskap om effekter av olika behandlingsmetoder, möjliga biverkningsrisker etc valde han ett alternativt sätt att hantera/behandla sina problem, han använde sig av (medicinsk) cannabis. Tillvaron, arbete och privatliv fungerade bättre tack vare cannabisanvändningen. För att slippa bli involverad i kriminell subkultur valde han efter ett tag att odla sin egen cannabis. Polisen fick reda på att Daniel beställt cannabisfrön och gjorde ett tillslag.
