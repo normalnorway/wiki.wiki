@@ -18,6 +18,8 @@ historie er det et lite, men betydningsfullt bidrag.
 * eller send den via anonym chat.
 
 
+## Historier
+
 ***
 
 Jeg ble tatt for å røyke en joint i gresset med en venninne, langt
@@ -30,7 +32,7 @@ Bærum, 2014.
 
 ***
 
-## Mistet lappen, stigmatisert og deprimert
+### Mistet lappen, stigmatisert og deprimert
 
 Lappen som jeg hadde fått et halvt år før jeg mistet den var en av
 de viktigste målene jeg hadde oppnådd i mitt liv. Når jeg ble tatt
