@@ -89,3 +89,13 @@ David har under många år lidit av ADHD, migrän, sömnsvårigheter och psorias
 #### Daniel
 
 När Daniel var 23 år gammal drabbades han av utbrändhet och sömnsvårigheter i kombination med en viss tids psykisk ohälsa i form av depression och ångest, vilket ledde till sjukskrivningar. Efter att ha skaffat sig kunskap om effekter av olika behandlingsmetoder, möjliga biverkningsrisker etc valde han ett alternativt sätt att hantera/behandla sina problem, han använde sig av (medicinsk) cannabis. Tillvaron, arbete och privatliv fungerade bättre tack vare cannabisanvändningen. För att slippa bli involverad i kriminell subkultur valde han efter ett tag att odla sin egen cannabis. Polisen fick reda på att Daniel beställt cannabisfrön och gjorde ett tillslag.
+
+***
+
+#### Føler jeg ikke blir tatt hensyn til i møte med psykiatrien.
+
+Rappet fra denne tråden på Norsk Freak Forum:
+http://freak.no/forum/showthread.php?t=279725
+
+... Det jeg angrer skikkelig på i møtet med psykiatrien var at jeg nevnte bruk av Cannabis tidligere. ...
+
