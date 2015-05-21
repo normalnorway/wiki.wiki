@@ -15,19 +15,17 @@ Listen er ikke i prioritert rekkefølge. Høringen (punkt 3) er det som
 haster mest nå, men velg heller det du har mest lyst til å gjøre og det
 du har best forutsetninger for.
 
-
-1) Skrive tekst til normal.no.
+## 1) Skrive tekst til [normal.no](http://normal.no).
 
 Det står svært lite om medisinsk cannabis på Normals nettside
-(http://normal.no/medisin/ & http://normal.no/faq/#medcan).
+(http://normal.no/medisin/ og http://normal.no/faq/#medcan).
 
 Det man skriver trenger ikke være veldig omfattende. Fokus burde være på
 norske forhold. Grammatikk og språk er *ikke* viktig – det kan andre
 forbedre etterhvert. Første steg er å få på plass informasjonen som skal
 være med.
 
-
-2) Lobbyér
+## 2) Lobbyér
 
 Legge press på myndigheter og relevante organisasjoner. Normal har laget
 dette brevet som kan sendes til Helseministeren:
@@ -38,8 +36,7 @@ pasientorganisasjonene og hvordan de stiller seg til medisinsk bruk.
 De kan f.eks. alle gis en karakter. Hvis du skal stille dem
 spørsmål og vil være anonym, kan vi operere som mellomledd.
 
-
-3) Høring
+## 3) Høring
 
 http://www.legemiddelverket.no/Nyheter/Andre/Sider/Hoering-forslag-om-endring-av-narkotikaforskriften-paragraf-19.aspx
 
@@ -56,27 +53,19 @@ lovendringen, ja, da er den kanskje ikke så ille?
 
 Ting som kan være lurt:
 
-1) Lese de andre organisasjonenes høringsuttalelser.
-
-2) Lese tidligere høringsuttalelser fra Normal
-(http://old.normal.no/arkiv.htm), eller andre.
-
-3) Sjekk det ferdige dokumentet som blir lagt frem for Stortinget. Her
-ser man hvordan høringsinnspillene blir inkorporert.
-https://www.regjeringen.no/nb/dokumenter/otprp-nr-22-2008-2009-/id540219/?docId=OTP200820090022000DDDEPIS&q=&navchap=1&ch=4
-«4.2.2.4 Høringsinstansenes syn»
-
-4) Få de medisinske aktivistene på banen!!
-
-5) Få med noen leger. Vi har én uttalelse fra en norsk lege om at tilbudet
-for smertebehandling er alt for dårlig. Kanskje det kan knyttes til
-denne saken?
+* Lese de andre organisasjonenes høringsuttalelser.
+* Lese tidligere høringsuttalelser fra [Normal](http://old.normal.no/arkiv.htm), eller andre.
+* Sjekk det ferdige dokumentet som blir lagt frem for Stortinget.
+  Her ser man hvordan høringsinnspillene blir inkorporert:
+  [«4.2.2.4 Høringsinstansenes syn»](https://www.regjeringen.no/nb/dokumenter/otprp-nr-22-2008-2009-/id540219/?docId=OTP200820090022000DDDEPIS&q=&navchap=1&ch=4)
+* Få de medisinske aktivistene på banen!
+* Få med noen leger. Vi har én uttalelse fra en norsk lege om at tilbudet
+  for smertebehandling er alt for dårlig. Kanskje det kan knyttes til denne saken?
 
 TODO: Få med de juridiske aspektene
 
 
-
-4) Pasienthistorier.
+## 4) Pasienthistorier
 
 Samle historier fra medisinske brukere. De kan godt være anonyme.
 Denne saken vil nok aldri vinnes før den personifiseres. Det var jo
@@ -89,11 +78,9 @@ hvordan forbudet påfører de ekstra lidelse i tillegg til sykdommen
 å frata dem medisin: Kartleg hvordan de rasjonaliserer dette for seg
 selv.)
 
-Vi har så vidt startet her:
-https://github.com/normalnorway/wiki/wiki/Forbud-som-skader
+Vi har så vidt startet her: https://github.com/normalnorway/wiki/wiki/Forbud-som-skader
 
-
-5) Hvor vanskelig er det å få cannabisbasert medisin i Norge?
+## 5) Hvor vanskelig er det å få cannabisbasert medisin i Norge?
 
 Cannabislegemiddelet Sativex® ble godkjent i Norge i 2012. Det var ca
 65 som fikk i 2012. Dette økte til ca 400 i 2013, for så å falle litt
@@ -114,8 +101,7 @@ Hvor mange leger frykter represalier? Vi har fått høre om én lege som har
 mistet lisensen pga. forskrivning av medisinsk cannabis, men har
 ikke fått undersøkt saken ennå.
 
-
-6) Allianse- / koalisjonspartnere
+## 6) Allianse- / koalisjonspartnere
 
 Ingen kamper vinnes alene!
 
@@ -127,7 +113,7 @@ dette mulige interessepartnere: Helsearbeidere, leger, politi,
 farmasøyter. Tenkt utradisjonelt! 
 
 
-7) Skriv kronikker og kronikksvar
+## 7) Skriv kronikker og kronikksvar
 
 Men ikke bruk mye tid på å diskutere med Actis eller andre som er
 ideologisk imot og/eller veldig fiksert på straff.
@@ -138,16 +124,18 @@ på trykk enn om man sender noe helt nytt. Men husk at målet ikke er
 borger. Målgruppen er ikke de som er fanatisk for eller i mot!
 
 
-8) Skulle gjerne hjulpet med har ikke tid
+## 8) Skulle gjerne hjulpet med har ikke tid
 
 Men du kjenner kanskje noen? Sende de i vår retning. Enten
 medisinske brukere og/eller folk som vil jobbe med å fremme saken.
 
-Har du mer penger enn tid<sup>1</sup>? Det er fullt mulig å øremerke donasjoner
+Har du mer penger enn tid?<sup>*</sup> Det er fullt mulig å øremerke donasjoner
 til den medisinske saken. Vi vurderer å sette opp en
 Crowdfunding-side for å ansatte en medisinsk lobbyist på f.eks. en
 20% stilling.
 
-<sup>1</sup> Strengt tatt burde du heller jobber mindre og heller
+* * *
+
+<sup>*</sup> Strengt tatt burde du heller jobber mindre og heller
 bruk mer tid med familie, venner og lokalmiljø. Men vi vet jo begge
 at det ikke kommer til å skje :)
