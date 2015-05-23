@@ -17,6 +17,7 @@ historie er det et lite, men betydningsfullt bidrag.
 * eller [rediger denne siden direkte](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader/_edit)) (minst jobb for oss!)
 * eller send den via anonym chat. TODO!
 
+TODO: Flytte de medisinske historiene til egen side.
 
 ## Historier
 
