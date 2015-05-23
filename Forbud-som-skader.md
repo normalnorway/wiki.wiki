@@ -100,3 +100,10 @@ http://freak.no/forum/showthread.php?t=279725
 
 ... Det jeg angrer skikkelig på i møtet med psykiatrien var at jeg nevnte bruk av Cannabis tidligere. ...
 
+***
+
+### Bekymringssamtale angående bruk av cannabis
+
+Rappet fra Ung.no: http://www.ung.no/oss/politi/90452.html
+
+... Mistanken kom jo av at navnet mitt har blitt nevnt av en bekjent, for alt de vet så kan det jo bare være et tomt rykte. Hvis jeg nekter å skrive under på avtalen om urintesting fordi jeg mener at grunnen er ikke skjellig, at de rett og slett ikke kan kreve urintesting basert på rykter. Kan de da utføre en tvungen prøve med tillatelse fra en jurist? ...
