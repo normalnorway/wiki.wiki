@@ -1,7 +1,4 @@
-Historier fra medisinske brukere
-================================
-
-TODO: Flytte de medisinske historien [fra her](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader) til hit.
+TODO: Flytte de medisinske historiene [fra her](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader) til hit.
 
 ## Introduksjon
 
@@ -19,7 +16,7 @@ pasienten og myndigheters ønsker og behov?
 
 Er du usikker på om historien din er relevant? Ja, den er det!
 
-## Hvordan dele min historie?
+## Hvordan dele sin historie?
 
 Ønsker du å dele din historie kan det gjøres på flere måter:
 
@@ -29,7 +26,7 @@ Er du usikker på om historien din er relevant? Ja, den er det!
 * eller send den via anonym chat. TODO
 
 Har du ingen historier selv, men kjenner noen som kanskje har det?
-Send dem lenke til denne siden. Takk!
+Send dem en lenke til denne siden da vel. Takk!
 
 
 ## Historier
