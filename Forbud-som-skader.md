@@ -14,7 +14,7 @@ historie er det et lite, men betydningsfullt bidrag.
 
 * Send den til post@normal.no
 * eller send den til oss på [Facebook](https://www.facebook.com/NormalNorway)
-* eller [rediger denne siden direkte](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader/_edit)) (minst jobb for oss!)
+* eller [rediger denne siden direkte](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader/_edit) (minst jobb for oss!)
 * eller send den via anonym chat. TODO!
 
 TODO: Flytte de medisinske historiene til egen side.
@@ -107,3 +107,30 @@ http://freak.no/forum/showthread.php?t=279725
 Rappet fra Ung.no: http://www.ung.no/oss/politi/90452.html
 
 ... Mistanken kom jo av at navnet mitt har blitt nevnt av en bekjent, for alt de vet så kan det jo bare være et tomt rykte. Hvis jeg nekter å skrive under på avtalen om urintesting fordi jeg mener at grunnen er ikke skjellig, at de rett og slett ikke kan kreve urintesting basert på rykter. Kan de da utføre en tvungen prøve med tillatelse fra en jurist? ...
+
+***
+
+### Bedre liv med cannabis
+
+Jeg er en bruker av marihuana for mine psykiske plager (ADD,
+bipolar og PTSD). Jeg fungerer godt med cannabis. Bruker det ulovlig
+nå, men planen var og benytte meg av den og få kontakt med
+en lege i Nederland. Men når [den muligheten ser ut til og bli
+borte](http://www.legemiddelverket.no/Nyheter/Andre/Sider/Hoering-forslag-om-endring-av-narkotikaforskriften-paragraf-19.aspx),
+for uansett om jeg kommer meg i jobb så vil jeg aldri ha råd til
+ukentlig tur til Nederland.
+
+Jeg er veldig nære å bli ufør. Har 3 år på AAP og ufør er det neste
+om ikke et mirakel skjer. Og cannabis er det, det hjelper meg
+fungere i hverdagen igjen. Jeg kunne skrivet mange grunner til hvor
+mye bedre livet er med cannabis. Men den viktigste for meg, er
+muligheten til å nyte øyeblikket. Hjertet mitt tåler heller ikke
+medisinene på markedet i dag. Derfor cannabis er eneste som er igjen
+for meg
+
+Hvis [denne loven](http://www.legemiddelverket.no/Nyheter/Andre/Sider/Hoering-forslag-om-endring-av-narkotikaforskriften-paragraf-19.aspx)
+går igjennom så ser jeg ikke andre muligheter en å ta ufør og
+flytte til Tsjekkia. (Helst Nederland, men veldig dyrt å
+bo der.)
+
+Jeg vil hjelpe å få Norge på rett spor!
