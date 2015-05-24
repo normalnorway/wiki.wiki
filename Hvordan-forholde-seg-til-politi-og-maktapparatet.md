@@ -96,3 +96,8 @@ Skaff din egen advokat hvis du trenger det. Ikke – jeg gjentar, ikke
 
 Ikke stol på hva politiet sier i et avhør. De har ikke lov til å lyve,
 men gjør dessverre det.
+
+**
+
+Essential Guide to Getting Away with Smoking Cannabis in England
+http://norml-uk.org/2014/09/essential-guide-getting-away-smoking-cannabis-england/
