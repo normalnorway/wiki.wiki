@@ -1,0 +1,1 @@
+TODO: Flytte de medisinske historien [fra her](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader) til hit.
