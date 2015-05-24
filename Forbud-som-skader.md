@@ -6,6 +6,18 @@ er temmelig godt dokumentert. Skader og negative effekter som følger
 i kjølvannet av totalforbudet mot cannabis er derimot dårlig
 dokumentert.
 
+Det overdrevne fokuset på straff og forbud fører til en jevn strøm
+av negativ interaksjon mellom borgere og myndigheter. I disse møtene
+med kontrollapparatet oppleves staten som undertrykkende og
+krenkende, og tilliten brytes ned. Tillit tar lang tid å bygge opp –
+men kan ødelegges på et øyeblikk.
+
+Dette gjør det problematisk å nå frem med informasjon og hjelp.
+Verdens helseorganisasjon har nå anerkjent dette problemet og gikk
+i 2014 ut med en [anbefaling om at stater avkriminaliserer eller
+legaliserer bruk av illegale
+rusmidler](http://www.drugpolicy.org/news/2014/07/world-health-organization-calls-drug-decriminalization-and-broad-drug-policy-reforms).
+
 Normal ønsker å dokumentere skader av forbudet, samt folks erfaring
 med hjelpe- og kontrollapparatet. Så har du lyst til å dele din
 historie er det et lite, men betydningsfullt bidrag.
