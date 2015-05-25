@@ -31,11 +31,10 @@ Send dem en lenke til denne siden da vel. Takk!
 
 ## Historier
 
-### Forbud som skader meg
+### Ingen psykolog vil hjelpe meg
 
 Jeg har PTSD etter traumatiske hendelser. For 10-15 år siden brukte jeg cannabis, helst marihuana, om kvelden for å slappe av og for å få sove. Det fungerte utmerket for meg. Så kom jeg til et punkt hvor jeg måtte ha profesjonell hjelp. Da måtte jeg slutte med cannabis for fastlegen sa det var ingen psykologer som ville hjelpe meg om jeg benyttet cannabis. Jeg har prøvd masse medisiner, men ingen har gitt meg samme hjelp som marihuana. Dessverre så er det fremdeles ikke lovlig å kjøpe i Norge i apotek eller på vinmonopolet. Jeg vurderer Nederland tur, det viktigste er at jeg får trygg ren marihuana. Så jeg støtter statlig regulering av cannabis til både medisinsk bruk og rekerasjonelt bruk og at staten tar seg av både produksjon og distribusjon.
 
 *Kristiansand*
 
 ***
-
