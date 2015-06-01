@@ -75,3 +75,31 @@ forsvinner. Oppgi gjerne sånn ca hvor i landet du kommer fra.
 [Klikk her for å generere tilfeldige navn](http://random-name-generator.info/)
 
 ***
+
+## Richard, Oslo
+
+Cannabis kurerer kjedsomhet. Det gjør meg mer tålmodig og hjelper
+meg å håndtere min dårlige impulskontroll. Demper humørsvingninger
+slik at jeg ikke skjeller ut folk på usaklig grunnlag og skammer meg
+etterpå (vel, det skjer fortsatt). Eller at jeg hisser meg opp over
+filleting. Det gjør meg mer empatisk; eller, jeg føler det gir meg en
+sterkere kontakt med andres føleleser, og minsker sannsynligheten
+for at jeg overkjører deres behov og ønsker. Det holder
+stormannsgalskapen min litt i sjakk. Kan brukes til å kutte toppene
+av hypomaniske episoder. Demper psykisk smerte når man er i et
+melankolsk stemningsleie. Det gir meg en indere ro de dagene jeg er
+for agitert til å jobbe med intellektuelt eller stillesittende
+arbeide. Letter innsovning og gir økt søvnkvalitet; uten at
+sløvhetsfølelsen henger noe særlig igjen dagen der på. Gitt meg
+innblikk med medfølgende forståelse for hva det innebærer å leve med
+angst, i.o.m. at overveldende cannabisrus kan gi angstlignende
+episoder (noia). (If seeing is beliving ...)
+
+Som folk flest har jeg et behov for å ruse meg (om noe større en
+snittet). Er ikke spesielt glad i alkoholrusen og dens bivirkninger.
+Jeg finner cannabisrusen utrolig mye mer appellerende, og forstår ikke
+hvorfor det er noe jeg skal være foruten. Til dags dato har ingen klart
+å gi meg et fornuftig svar på det.
+
+Merk: Man skal være forsiktig hvis man bruker cannabis for å lindre
+mentalt ubehag. Det kan slå begge veier.
