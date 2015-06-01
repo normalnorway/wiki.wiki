@@ -76,7 +76,7 @@ forsvinner. Oppgi gjerne sånn ca hvor i landet du kommer fra.
 
 ***
 
-## Richard, Oslo
+### Richard, Oslo
 
 Cannabis kurerer kjedsomhet. Det gjør meg mer tålmodig og hjelper
 meg å håndtere min dårlige impulskontroll. Demper humørsvingninger
