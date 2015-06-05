@@ -36,7 +36,7 @@ TODO: Flytte de medisinske historiene til egen side.
 ### På konkursens rand
 
 Jeg skulle fornye vogntoglappen og måtte da på utvidet helsesamtale
-med psykiater for å få helseatest pga min ADHD-diagnose. Etter å ha
+med psykiater for å få helseattest pga min ADHD-diagnose. Etter å ha
 snakket varmt om cannabis som sovemedisin varslet psykiateren
 myndighetene, noe som førte til at politiet inndro sertifikatet
 mitt. Jeg har ingen prikker og hater at folk kjører i påvirka
