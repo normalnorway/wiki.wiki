@@ -101,3 +101,35 @@ men gjør dessverre det.
 
 Essential Guide to Getting Away with Smoking Cannabis in England
 http://norml-uk.org/2014/09/essential-guide-getting-away-smoking-cannabis-england/
+
+
+## Historier / eksempler
+
+### Ikke la deg presse til å signere papirer
+
+Politie tok ifra mæ lappen, læge kom tell stasjon og tok blodprøve,
+fysiske og psykiske tæsta av mæ. Di holdt lappen i beslag, førr
+d kan di jør i opp tell 3 uke. Innen di 3 uken skal d vær rættsak.
+Ætter ca. 2 uke fikk vi papiran fra lægen der lægen hadde vurdert mæ
+som ikke påvirket. Ætter 3 uke, dagen før rættsaken, kom analysen
+av blodprøvan og resultatet viste sæ å ligg under grænsa. Politiet
+hennla saken.
+
+Tell opplysning så skreiv æ aldri under på førerkortbeslag eller nån
+papira politie villa ha mæ tell å underskriv.
+
+Ca. 4-5 daga ætter dette blei æ stoppa i rutinekontroll.  Måtte da
+kom ut av biln, bli ransaka, lyst i øyan, måtte ta fysiske tæsta og
+di ransaka biln min, dettan va i ei lokal bygd mens mange bekjente
+kjørte førbi og så d heile. D va vældi ubehageli. Når æ trua me
+å reng advokatn lot di mæ kjør.
+
+Sett idag me lappen i handa og e dritgla førr at æ aldri lot mæ lur
+me å skriv under på papiran,
+
+*Liten by, 2014*
+
+**LÆRDOM: IKKE skriv under på papirer politiet presenterer deg uten
+å forhøre med en advokat – det kan godt være politiet prøver å lure
+deg til å si fra deg rettighetene dine. Føler du deg trakassert
+eller urettmessig behandlet av politiet? Kontakt en advokat!**
