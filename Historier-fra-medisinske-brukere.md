@@ -48,3 +48,21 @@ lover.
 Jeg har PTSD etter traumatiske hendelser. For 10-15 år siden brukte jeg cannabis, helst marihuana, om kvelden for å slappe av og for å få sove. Det fungerte utmerket for meg. Så kom jeg til et punkt hvor jeg måtte ha profesjonell hjelp. Da måtte jeg slutte med cannabis for fastlegen sa det var ingen psykologer som ville hjelpe meg om jeg benyttet cannabis. Jeg har prøvd masse medisiner, men ingen har gitt meg samme hjelp som marihuana. Dessverre så er det fremdeles ikke lovlig å kjøpe i Norge i apotek eller på vinmonopolet. Jeg vurderer Nederland tur, det viktigste er at jeg får trygg ren marihuana. Så jeg støtter statlig regulering av cannabis til både medisinsk bruk og rekerasjonelt bruk og at staten tar seg av både produksjon og distribusjon.
 
 *Kristiansand*
+
+***
+
+### Tvangsmedisinert med psykofarmaka
+
+Jeg har blitt "tvangsmedisinert" med lykkepiller og psykofarmaka.
+Jeg har havnet i de mest vanvittige situasjonene man kan
+tenke seg på grunn av min kamp for legalisering av cannabis. Jeg har
+PTSD som er dokumentert forbundet med tvangsbruk i barndommen.
+Derfor forsterker og aktiverer all tvangsbruk mine symptomer. Jeg
+har derfor blitt innlagt i psykiatriske sykehus under soning av mine
+dommer på grunn av cannabis. Der har jeg blitt tvunget til å ta
+dritten. Jeg visste jo at jeg ville oppleve skikkelig tvang hvis jeg
+nektet, så jeg lærte meg teknikker for å beholde det i munnhulen for
+så å spytte det ut, men jeg har også prøvd dritten. Hadde jeg latt
+dem holde på, ville jeg mest sannsynlig ha vært grønnsak i dag.
+
+*Bergen*
