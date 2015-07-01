@@ -103,3 +103,38 @@ hvorfor det er noe jeg skal være foruten. Til dags dato har ingen klart
 
 Merk: Man skal være forsiktig hvis man bruker cannabis for å lindre
 mentalt ubehag. Det kan slå begge veier.
+
+***
+
+### Adam, Vestlending
+
+En stund siden jeg jeg fyrte en nå, men primært så ønsker jeg frihet
+over eget liv. Det er kanskje synd å si det men uten har jeg ikke
+noe liv. Vet ikke om jeg skal skylde på ADHD, men det er i hvert fall
+en medvirkende årsak. Jeg er rett og slett en arbeidsmaskin. Jeg
+klarer ikke å ikke gjøre noe. Jeg klarer ikke se på mer enn en
+"TV-enhet" av gangen, dvs. en episode av eller annen serie eller en
+film. Jeg klarer ikke slappe av. Jeg har fulltidsjobb som ingeniør,
+men har en ekstrajobb så jeg kan jobbe litt ekstra. 40 timer arbeidsuke
+føles ofte for lite.
+
+Uten Cannabis er jeg uten selvinnsikt og empati. Uten Cannabis er
+jeg i et mentalt fengsel. Uten Cannabis er det eneste jeg gjør
+å vente på å legge meg så jeg kan stå opp å gå på jobb. Uten
+Cannabis har jeg ingen ro og 100 ting å tenke på av gangen. Uten
+Cannabis er jeg en arbeidsmaur.
+
+Det jeg ønsker mest for øyeblikket er frihet over eget liv. Frihet
+til å kunne gå hjem fra jobb, ta meg to trekk, slappe av med min
+samboer og nyte en god middag. Kunne ha kvalitetstid sammen. Jeg får
+et helt annet perspektiv på livet med Cannabis. Jeg får frihet. Å ta
+til bake min menneskelige rett til å plante en ("ulovlig") plante,
+sette seg i sofaen med en *Arizer extreme q*, ta noen gode trekk og gi
+staten langefingeren – det gir en ekstrem følelse av frihet. En følelse
+av å ta kontroll over en situasjon som går over alle støvelskaft. De
+samme dresskledde møkkamennene som er på god vei til å styre den
+vestlige verden mot en potensiell ny verdenskrig, har gjort det
+forbudt å plante enkelte planter, som om de var en allmektig Gud.
+Dette er ikke mennesker. Dette er psykopater. Og vi lar oss
+kontrollere. En youtuber oppsummerte det slik: "The government don't
+have any power, they have our obedience!".
