@@ -125,7 +125,7 @@ kjørte førbi og så d heile. D va vældi ubehageli. Når æ trua me
 å reng advokatn lot di mæ kjør.
 
 Sett idag me lappen i handa og e dritgla førr at æ aldri lot mæ lur
-me å skriv under på papiran,
+me å skriv under på papiran.
 
 *Liten by, 2014*
 
