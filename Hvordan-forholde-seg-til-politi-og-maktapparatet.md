@@ -7,7 +7,6 @@ Send dine spørsmål til <mailto:post@normal.no>.
 
 **Merk: Under utarbeidelse. Kan inneholder feil.**
 
-
 ## Innledning
 
 Loven mot personlig cannabisbruk brytes ofte. I 2013 ble 29 600 nordmenn
@@ -73,6 +72,50 @@ de kan bruke når rettighetene blir krenket.
 
 ## Hvordan te seg i møte med politi?
 
+### Praktiske råd
+
+Høflig og imøtekommende, men bestemt.
+
+Vær gjerne den som initierer kontakten hvis politiet er på vei bort
+for å sjekke deg ut. Jeg pleier å si: «Hei! Hva kan jeg hjelpe deg
+med?»
+
+Spør de om å få sjekke lommene, sekken, veska, o.l., svar nei!
+Grunnen til at de spør deg om å få lov, er fordi det er veldig
+vanskelig for dem å gjøre det uten ditt samtykke. IKKE SI I FRA DEG
+DINE RETTIGHETER!
+
+Rastafletter eller cannabismotiv på klær o.l. er IKKE skjellig grunn
+til misstanke. Hvis politiet prøver å spørre deg ut eller ransake
+deg på bakgrunn av dette, er det sosial profilering de driver med.
+Det har de ikke mandat til!
+
+Du kan godt være åpen med at du har brukt cannabis tidligere, men
+aldri innrøm når, hvor eller hvor mye. Ingen grunn til å bringe opp
+dette temaet selv, men hvis politiet spør deg og de antageligvis vet
+svaret, er det bedre å svare dette enn å lyve. Alternativt kan man
+si: «jeg ønsker ikke å inkriminere meg selv».
+
+Dropp sarkasme og (passiv) aggressivitet.
+
+Ikke begynn å diskuter. Ikke gå i den fellen å tro at du er smartere
+enn dem. Altså ikke prøv å «outsmarte» politiet. Antageligvis er det
+deg selv du ender opp med å lure.
+
+Ikke lyv! La heller være å svare. Føler du deg presset eller
+urettmessig behandlet, forklar dem hvordan du føler det og si du vil
+snakke med en advokat.
+
+Møt blikket; se dem i øynene. Synes du det er ubehagelig, stirr på
+et punkt rett over neseroten. De vil tro du ser dem i øynene.
+
+Husk å spør om navn og/eller tjenestenummer, og skriv dette ned. På
+den måten informerer du konstabelen om at handlingene kan få
+konsekvenser (etterrettelighet).
+
+Kle deg pent og ordentlig. Snakk pent og ordentlig. Oppfør deg som
+om du kommer fra en respektert familie. Som en sa til meg: «Jeg har
+knekt koden. Politiet stopper meg aldri lenger!»
 
 
 ## Råtekst
