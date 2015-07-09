@@ -45,6 +45,25 @@ jurister, så trenger du juridisk veiledning anbefaler vi å kontakte en
 advokat. Forfatterne er kunnskapsrike om emnet, men er for lekfolk
 å regne.
 
+## Politiet bruker skitne triks
+
+Politiet bruker en god del skitne triks – mange som de ikke en gang
+har lov til å bruke. Men som de fortsetter å bruke fordi folk finner
+seg i det, og politiet slipper unna med det (nesten) hver gang.
+
+Hvis man kjenner sine rettigheter og klarer å forsvare dem, er ikke
+dette noe stort problem (for den enkelte). Dessverre er det mange som
+ikke gjør det, noe som fører til at forbudet rammer veldig skjevt.
+Og i praksis er det marginaliserte grupper som straffes. De som har
+klart å «knekke koden» slipper unna.
+
+En demokratisk måte dette kan stoppes på er å dokumentere og
+eksponere politiets praksis. Samt lære opp folket og gi dem
+informasjon om deres rettigheter og hvordan de burde te seg i møte med
+myndighetene for at rettighetene blir ivaretatt. Og gi dem verktøy
+de kan bruke når rettighetene blir krenket.
+
+
 
 ## Ikke godta offerrollen!
 
