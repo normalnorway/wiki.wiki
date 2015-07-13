@@ -124,7 +124,7 @@ på trykk enn om man sender noe helt nytt. Men husk at målet ikke er
 borger. Målgruppen er ikke de som er fanatisk for eller i mot!
 
 
-## 8) Skulle gjerne hjulpet med har ikke tid
+## 8) Skulle gjerne hjulpet men har ikke tid
 
 Men du kjenner kanskje noen? Sende de i vår retning. Enten
 medisinske brukere og/eller folk som vil jobbe med å fremme saken.
