@@ -67,8 +67,7 @@ de kan bruke når rettighetene blir krenket.
 An law school professor and former criminal defense attorney tells you why you should never agree to be interviewed by the police: https://www.youtube.com/watch?v=6wXkI4t7nuc
 (Hopp til 27:30 for å høre politimannen fortelle om metodene han bruker.)
 
-Y-Stop highlights your rights and vital skills needed to handle police stop and search scenarios:
-https://www.youtube.com/watch?v=Yv7E5KF5Xxo, https://www.youtube.com/watch?v=zTemRfBoMQI
+Y-Stop highlights your rights and vital skills needed to handle police stop and search scenarios: [Part one](https://www.youtube.com/watch?v=Yv7E5KF5Xxo), [part two](https://www.youtube.com/watch?v=zTemRfBoMQI).
 
 
 ## Ikke godta offerrollen!
