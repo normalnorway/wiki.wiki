@@ -129,12 +129,10 @@ TODO
 
 ## Forum
 
-[Norsk cannabisforum (NorCan)](https://norcan.org/)
-
-[NorCan – Cannabisaktivisten](https://norcan.org/ipb/forum/104-cannabisaktivisten/)
-
-[Norsk Freakforum – Rusmidler](http://freak.no/forum/forumdisplay.php?f=70)
-
+* [Norsk cannabisforum (NorCan)](https://norcan.org/)
+* [NorCan – Cannabisaktivisten](https://norcan.org/ipb/forum/104-cannabisaktivisten/)
+* [Norsk Freakforum – Rusmidler](http://freak.no/forum/forumdisplay.php?f=70)
+* [Norsk Freakforum – Rusdebatt](http://freak.no/forum/forumdisplay.php?f=179)
 
 ## Wiki
 
