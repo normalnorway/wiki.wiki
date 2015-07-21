@@ -6,6 +6,8 @@ Hva føler du at det gir deg? Hva føler du at det tar fra deg?
 Legg til din (anonymiserte) historie nederst på denne siden, eller
 send den til <post@normal.no>. Takk!
 
+[Hopp direkte til historiene.](https://github.com/normalnorway/wiki/wiki/Hvorfor-bruker-mennesker-cannabis%3F#s%C3%A5-hvorfor-bruker-du-cannabis)
+
 ## Moralsk vs umoralsk rus
 
 Hvorfor bruker mennesker egentlig rusmidler? I avholdsfolkets
