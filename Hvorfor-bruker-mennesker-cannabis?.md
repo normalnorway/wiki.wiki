@@ -138,3 +138,17 @@ forbudt å plante enkelte planter, som om de var en allmektig Gud.
 Dette er ikke mennesker. Dette er psykopater. Og vi lar oss
 kontrollere. En youtuber oppsummerte det slik: "The government don't
 have any power, they have our obedience!".
+
+***
+
+### Alfred, Sør-Norge
+
+Fordi jeg liker det. Det endrer måten jeg tenker på og hjelper meg
+å holde fokus på treningen. For det første gir det meg mer skjerpet
+fokus på riktig teknikk, og for det andre gjør det det lettere å
+ignorere den plagsomme stemmen som dukker opp i hodet og sier:
+«Såå sliten, klarer ikke mer!» når melkesyra begynner å hope seg
+opp. Rusen gjør meg i stand til å yte mye mer av ren viljestyrke,
+når det er riktig strain, vel å merke. Det er stor forskjell på
+cannabis og cannabis, og den tunge sofa-hasjen som er foretrukken
+vare hos så mange er dårlig egnet til formålet.
