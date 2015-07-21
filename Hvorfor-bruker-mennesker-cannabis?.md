@@ -154,3 +154,15 @@ opp. Rusen gjør meg i stand til å yte mye mer av ren viljestyrke,
 når det er riktig strain, vel å merke. Det er stor forskjell på
 cannabis og cannabis, og den tunge sofa-hasjen som er foretrukken
 vare hos så mange er dårlig egnet til formålet.
+
+***
+
+### Kristoffer
+
+Det fjerner stress og uro slik at jeg slipper å ta sovetableter når jeg røyker om kvelden.
+
+***
+
+### Rudolph, Vestlandet
+
+Hvorfor: Ikke fordi jeg liker det, for det gjør jeg ikke. Men, fordi jeg liker alternativet (og bivirkningene av det) ennå mindre.
