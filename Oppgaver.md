@@ -16,3 +16,6 @@ Sammle brukerhistorier til disse sidene:
 2. [Historier fra medisinske brukere](https://github.com/normalnorway/wiki/wiki/Historier-fra-medisinske-brukere)
 3. [Hvordan forholde seg til politi og maktapparatet](https://github.com/normalnorway/wiki/wiki/Hvordan-forholde-seg-til-politi-og-maktapparatet)
 
+### Hva innebærer det å jobbe som frivillig hos Normal?
+
+Les mer her: http://normal.no/sider/frivillig/
