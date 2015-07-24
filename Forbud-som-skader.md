@@ -155,3 +155,10 @@ flytte til Tsjekkia. (Helst Nederland, men veldig dyrt å
 bo der.)
 
 Jeg vil hjelpe å få Norge på rett spor!
+
+***
+
+### Tomas, Vestlandet
+
+Utrolig feilslått politikk, jeg hadde ikke problemer etter å ha røykt
+i 25 år, før jeg møtte politi og POD (politidirektoratet, red. anm.).
