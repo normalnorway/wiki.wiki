@@ -1,4 +1,5 @@
-TODO: Flytte de medisinske historiene [fra her](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader) til hit.
+TODO: Flytte de medisinske historiene [fra her](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader) til hit.  
+TODO: Legge til fiktive navn: http://random-name-generator.info/
 
 ## Introduksjon
 
