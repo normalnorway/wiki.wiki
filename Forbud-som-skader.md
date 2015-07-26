@@ -162,3 +162,11 @@ Jeg vil hjelpe å få Norge på rett spor!
 
 Utrolig feilslått politikk, jeg hadde ikke problemer etter å ha røykt
 i 25 år, før jeg møtte politi og POD (politidirektoratet, red. anm.).
+
+***
+
+### Ærlig vordende mor truet med tvangsinnleggelse
+
+Var såpass ærlig da jeg ble gravid. å si til jordmor at jeg hadde røykt hasj sporadisk de siste årene. Og dermed var ballen satt i gang med urinprøver, og møte med sosialen. Ble behandlet som om jeg var en avhengig rusmisbruker som må overvåkes i tilfelle tilbakefall, med streng beskjed om at hvis positiv prøve, eller unnlatt oppmøte, vile føre til tvangsinnleggelse og avrusning. Ok, jeg skjønner at dem vil skjerme barna, og det finnes faktiske tilfeller der mor trenger denne oppfølgning. Men det må da gå an å skille disse to typene mennesker. Brukere og misbrukere.
+
+Kilde: http://www.klikk.no/forum/dinbaby/index.php/topic/9331317-l%C3%B8rdagsnarkomani/#entry139630605
