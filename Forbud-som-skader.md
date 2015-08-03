@@ -178,3 +178,67 @@ Kilde: http://www.klikk.no/forum/dinbaby/index.php/topic/9331317-l%C3%B8rdagsnar
 – Jeg kjenner til personer som har mistet samværsrett med egne barn, utelukkende fordi de røyker hasj i helgene, sier Åslid. Dette ville aldri skjedd med en “helgedranker”.
 
 Kilde: [forskning.no – Lørdagsnarkomane](http://forskning.no/alkohol-og-narkotika-sosialantropologi/2008/02/lordagsnarkomane)
+
+***
+
+### Sosiale konsekvenser av et hasjforbud
+
+**De sosiale konsekvensene et forbud medfører er altfor store
+i forhold til skaden de forsøker å forhindre.**
+
+*Her følger en fiktiv historie basert på reelle historier fortalt til
+Normal. En historie om hvordan en person – som kunne vært din nabo
+eller en i familien – kan bli behandlet i den alt-omsluttende kampen
+mot narkotikadjevelen.*
+
+Mann 34 år, gift m/ 2 barn, fast jobb som regnskapsfører. Har røkt
+hasj minst én gang i uka siden 18-års alder; en sjelden gang har han
+tatt en stripe amfetamin eller kokain, så sjeldent at det går år
+i mellom hver gang. Han er hos byens «offisielle» hasj-pusher. På
+vei ut døra blir han møtt av 7-8 politifolk i uniform, med hjelmer
+og skjold, og gjerne 2-3 sivilkledde politi. Han blir brutalt kasta
+i bakken, der ute på gata blir han ransaket og delvis strippet,
+politiet finner 10 gram hasj. Regnskapsføreren blir kastet på
+glattcelle, politiet tar husnøkler og smarttelefon.
+
+Politiet låser opp døra hjemme hos mannen. Kona og barna er hjemme,
+barna på to og fem år er på vei i seng. Inn låser det seg 4-5
+politifolk; utenfor står to uniformerte politibiler. Barnevernet
+blir tilkalt. Barna blir satt i beredskapshjem. Politiet har også
+nøkler til arbeidsplassen din, men de venter til alle kollegene er
+på plass før de dukker opp fult uniformerte på arbeidsplassen for
+å ødelegge arbeidsforholdet til den uheldige regnskapsføreren.
+
+Alt dette foregår mens mannen sitter i avhør med en blanding av
+David Caruso (CSI) og Hermansen i Olsenbanden. Avhører deg og prøver
+ofte å få deg til å tyste. Helst bli informant, og ofte skremmer de
+med at han aldri får se barna sine igjen; med mindre han
+samarbeider med politiet, så klart. Maktmiddelet: Politiet kan velge
+hvilken informasjon de gir Barnevernet. Hvis han ikke samarbeider
+(les: «tyster») da gir de gjerne informasjon til Barnevernet som er
+negativ. Kona kan få tilbake barna kun hvis hun velger og ikke ha
+kontakt med sin mann – barnas far! Mannen mister jobben som
+regnskapsfører, og statistisk sett kommer han heller ikke til å få
+jobb som det i fremtiden heller.
+
+Utfallet av dette kan bli mange. Ett ekstremt ytterpunkt er
+selvmord! Tapet av familie, jobb, og sosialt nettverk, samt
+stigmatiseringen og generaliseringen fra samfunnet kan bli for stor til
+å leve med.
+
+Eller så gir han opp, taler sin sak siden han nå er dømt og stempla
+som narkoman av samfunnet. I retten blir han kanskje idømt en
+overkommelig bot samt en betinget dom. Den straffen er som ett klask
+på hånda i forhold til den «sosiale» straffen.
+
+Mange går da den korte veien til andre som er sosialt utstøtt. Der
+finnes det ting som gjør at du overlever følelsesmessig. Aksepten
+finner man hos andre som har opplevd det samme – ikke hos resten av
+samfunnet. Rusbruk døyver skammen og sorgen over det tapte.
+
+Og slik kan vi fortsette i det uendelige. Akkurat dette var en oppdiktet
+situasjon, men alle dens bestanddeler har vi hørt minst én gang,
+ofte mange. Vi lover det er mange som kjenner seg igjen i det som
+fortelles. Dette er menneskene som må lide for politiets kunstig
+høye oppklaringsprosent.
+
