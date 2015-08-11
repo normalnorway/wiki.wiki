@@ -1,5 +1,11 @@
+[Historier fra medisinske brukere](https://github.com/normalnorway/wiki/wiki/Historier-fra-medisinske-brukere)
 
-## Norske medisinske grupperinger på Facebook
+[Medisinsk cannabis: Strategi og oppgaver](https://github.com/normalnorway/wiki/wiki/Medisinsk-cannabis:-Strategi-og-oppgaver)
+
+
+## Facebook
+
+*Norske medisinske grupperinger på Facebook.*
 
 Cannabinoid Medisin (Secret group)  
 <https://www.facebook.com/groups/medcan/>  
