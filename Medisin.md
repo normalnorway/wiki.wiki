@@ -22,5 +22,5 @@ Cannabis er medisin - Legaliser nå. (Community / Page)
 Administratorer for medisinsk cannabis (Secret group)  
 <https://www.facebook.com/groups/1449736685294133/>  
 
-ProsjektMedisinskMarihuana (Secret group)
-<https://www.facebook.com/groups/247776118744939/>
+ProsjektMedisinskMarihuana (Secret group)  
+<https://www.facebook.com/groups/247776118744939/>  
