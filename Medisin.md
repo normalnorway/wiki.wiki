@@ -7,7 +7,7 @@
 
 ## Facebook
 
-*Norske medisinske grupperinger på Facebook.*
+**Norske medisinske grupperinger på Facebook.**
 
 Cannabinoid Medisin (Secret group)  
 <https://www.facebook.com/groups/medcan/>  
@@ -26,3 +26,8 @@ Administratorer for medisinsk cannabis (Secret group)
 
 ProsjektMedisinskMarihuana (Secret group)  
 <https://www.facebook.com/groups/247776118744939/>  
+
+**Nordiske medisinske grupperinger på Facebook.**
+
+Snak Med Din Læge Om Cannabis (Closed group)  
+https://www.facebook.com/groups/1497145197167172/  
