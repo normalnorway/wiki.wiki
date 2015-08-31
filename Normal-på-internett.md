@@ -14,6 +14,38 @@ Dette er også en liste over ting vi trenger hjelp til.
 Det er også et fint utgangspunkt hvis du lurere på hva du kan gjøre.
 
 
+## Normal på Facebook
+
+Facebook-siden: Normal Norway  
+<https://www.facebook.com/NormalNorway>
+
+### Grupper
+
+Normal Norway (NORML) [Closed Group]  
+<https://www.facebook.com/groups/NormlNorway/>
+
+Normal-Forum [Closed Group]  
+<https://www.facebook.com/groups/NormalForum/>
+
+Normal-Nyhetstips [Public]  
+<https://www.facebook.com/groups/NormalNyhetstips/>
+
+Normal-Skrivestue [Public]  
+<https://www.facebook.com/groups/NormalSkrivestue/>
+
+Normal-Aktivister [Secret Group]  
+<https://www.facebook.com/groups/normal.norway/>
+
+#### E-post til Facebook-gateway
+
+Man kan poste til disse gruppene ved å sende e-post til:
+&lt;gruppenavn&gt;@groups.facebook.com
+
+Eksempel:
+- NormalNyhetstips@groups.facebook.com
+- NormalForum@groups.facebook.com
+
+
 ## Normal.no
 
 <http://normal.no>
