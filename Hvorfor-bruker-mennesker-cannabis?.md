@@ -74,7 +74,7 @@ spørsmålet. Det har vi ikke tenkt å tillate! Legg derfor til din
 historie under. Gjør den så anonym som mulig, uten at essensen
 forsvinner. Oppgi gjerne sånn ca hvor i landet du kommer fra.
 
-[Klikk her for å generere tilfeldige navn](http://random-name-generator.info/)
+[Klikk her for å generere tilfeldige navn](http://random-name-generator.info/).
 
 ***
 
