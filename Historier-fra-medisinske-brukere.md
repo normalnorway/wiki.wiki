@@ -1,5 +1,4 @@
 TODO: Flytte de medisinske historiene [fra her](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader) til hit.  
-TODO: Legge til fiktive navn: http://random-name-generator.info/
 
 ## Introduksjon
 
@@ -42,13 +41,15 @@ godt og får god appetitt. Så jeg slipper å reise til utlandet
 å betale store summer for max. lovlig 90 gram. Ikke bryter jeg noen
 lover.
 
+*– Robert*
+
 ***
 
 ### Ingen psykolog vil hjelpe meg
 
 Jeg har PTSD etter traumatiske hendelser. For 10-15 år siden brukte jeg cannabis, helst marihuana, om kvelden for å slappe av og for å få sove. Det fungerte utmerket for meg. Så kom jeg til et punkt hvor jeg måtte ha profesjonell hjelp. Da måtte jeg slutte med cannabis for fastlegen sa det var ingen psykologer som ville hjelpe meg om jeg benyttet cannabis. Jeg har prøvd masse medisiner, men ingen har gitt meg samme hjelp som marihuana. Dessverre så er det fremdeles ikke lovlig å kjøpe i Norge i apotek eller på vinmonopolet. Jeg vurderer Nederland tur, det viktigste er at jeg får trygg ren marihuana. Så jeg støtter statlig regulering av cannabis til både medisinsk bruk og rekerasjonelt bruk og at staten tar seg av både produksjon og distribusjon.
 
-*Kristiansand*
+*– Adam, Kristiansand*
 
 ***
 
@@ -66,4 +67,4 @@ nektet, så jeg lærte meg teknikker for å beholde det i munnhulen for
 så å spytte det ut, men jeg har også prøvd dritten. Hadde jeg latt
 dem holde på, ville jeg mest sannsynlig ha vært grønnsak i dag.
 
-*Bergen*
+*– Edith, Bergen*
