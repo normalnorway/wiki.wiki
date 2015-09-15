@@ -1,5 +1,3 @@
-TODO: Flytte de medisinske historiene [fra her](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader) til hit.  
-
 ## Introduksjon
 
 Normal holder på å samle og dokumentere pasienthistorier. På denne
@@ -68,3 +66,57 @@ så å spytte det ut, men jeg har også prøvd dritten. Hadde jeg latt
 dem holde på, ville jeg mest sannsynlig ha vært grønnsak i dag.
 
 *– Edith, Bergen*
+
+***
+
+### Fire historier om medisinsk bruk
+
+Fire (svenske) historier om medisinsk bruk og hvordan myndighetene slår ned på dette. [Hentet fra Magnus Callmyrs blogg](http://www.magnuscallmyr.se/2015/02/17/effekter-av-var-repressiva-narkotikapolitik/).
+Under finner du korte utdrag.
+
+#### Jens, 37 år
+
+För ca 10 år sedan tog Jens kontakt med sjukvården för att få hjälp med ångest och depression. Han fick flera läkemedel och sedan samtalsstöd, men han upplevde att läkemedlen snarare gjorde honom sämre än bättre. ... Jens valde då för ca fem sex år sedan att testa att använda cannabis och beskriver själv resultaten med orden ”Jag sov som ett barn och jag hade ingen ångest eller oro alls. Depressionen försvann och min drivkraft kom tillbaka”. ... Sedan så förändrades allt, för snart ett år sedan stormade tre civilklädda poliser in hemma hos honom. Jens har därefter blivit sjukskriven.
+
+#### Urban, 39 år, tidligare polis
+
+Under en längre tid hade han fått hjälp från samhället med att medicinera med läkemedel mot depression, sömnproblem samt ADHD. När det inte var tillräckligt självmedicinerade han med alkohol. ... Urban erfor även att cannabis fungerade bättre än morfin som smärtlindring efter hans diskbråck-operation. ... I januari 2015 stoppades Urban av de forna kollegorna som kom med 3 civilpolisbilar för att gripa honom. ... Det ledde till att Urban stämplas som kriminell, förlorar körkortet, förlorar jobbet, måste sälja huset och har fått problem med umgänget med sina barn på grund av mammans åsikter om cannabis, samt att han står utan medicinering som han upplever fungerar.
+
+#### David, 38 år
+
+David har under många år lidit av ADHD, migrän, sömnsvårigheter och psoriasis. Som så många andra fick han diverse läkemedel men upplevde inte tillfredsställande resultat. Efter att ha läst på om att cannabis kan ha positiva effekter på den problematik han har valde han att prova cannabisolja. En dag när David kommer hem väntade en civil polisbil utanför huset, etter tips med ursprung i Davids f d sambo. David tvingades till integritetskränkande urinprov och satt anhållen i två dygn. Nu står David åtalad för narkotikabrott och väntar rättegång. Han fråntogs, med socialtjänstens hjälp, umgänget med sina barn.
+
+#### Daniel
+
+När Daniel var 23 år gammal drabbades han av utbrändhet och sömnsvårigheter i kombination med en viss tids psykisk ohälsa i form av depression och ångest, vilket ledde till sjukskrivningar. Efter att ha skaffat sig kunskap om effekter av olika behandlingsmetoder, möjliga biverkningsrisker etc valde han ett alternativt sätt att hantera/behandla sina problem, han använde sig av (medicinsk) cannabis. Tillvaron, arbete och privatliv fungerade bättre tack vare cannabisanvändningen. För att slippa bli involverad i kriminell subkultur valde han efter ett tag att odla sin egen cannabis. Polisen fick reda på att Daniel beställt cannabisfrön och gjorde ett tillslag.
+
+***
+
+### Bedre liv med cannabis
+
+Jeg er en bruker av marihuana for mine psykiske plager (ADD,
+bipolar og PTSD). Jeg fungerer godt med cannabis. Bruker det ulovlig
+nå, men planen var og benytte meg av den og få kontakt med
+en lege i Nederland. Men når [den muligheten ser ut til og bli
+borte](http://www.legemiddelverket.no/Nyheter/Andre/Sider/Hoering-forslag-om-endring-av-narkotikaforskriften-paragraf-19.aspx),
+for uansett om jeg kommer meg i jobb så vil jeg aldri ha råd til
+ukentlig tur til Nederland.
+
+Jeg er veldig nære å bli ufør. Har 3 år på AAP og ufør er det neste
+om ikke et mirakel skjer. Og cannabis er det, det hjelper meg
+fungere i hverdagen igjen. Jeg kunne skrivet mange grunner til hvor
+mye bedre livet er med cannabis. Men den viktigste for meg, er
+muligheten til å nyte øyeblikket. Hjertet mitt tåler heller ikke
+medisinene på markedet i dag. Derfor cannabis er eneste som er igjen
+for meg.
+
+Hvis [denne loven](http://www.legemiddelverket.no/Nyheter/Andre/Sider/Hoering-forslag-om-endring-av-narkotikaforskriften-paragraf-19.aspx)
+går igjennom så ser jeg ikke andre muligheter en å ta ufør og
+flytte til Tsjekkia. (Helst Nederland, men veldig dyrt å
+bo der.)
+
+Jeg vil hjelpe å få Norge på rett spor!
+
+*– Leslie*
+
+***
