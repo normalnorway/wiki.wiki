@@ -166,3 +166,29 @@ Det fjerner stress og uro slik at jeg slipper å ta sovetableter når jeg røyke
 ### Rudolph, Vestlandet
 
 Hvorfor: Ikke fordi jeg liker det, for det gjør jeg ikke. Men, fordi jeg liker alternativet (og bivirkningene av det) ennå mindre.
+
+***
+
+### Jorge
+
+Å kunne ta en joint og slappe av og få noe annet å tenke på er så og
+si det eneste lyspunktet i livet mitt for tiden. [...] Blitt ganske
+lei av alkohol og dagen derpå. Jeg vet at cannabis kan forverre
+depresjoner og angst, men akkurat sånn som situasjonen i livet mitt
+er akkurat nå så spiller ikke det noen rolle.
+
+***
+
+### Elisa
+
+Røyket veldig mye før i tiden uten at det var noe problem. Litt
+standard paranoia når jeg var inne på butikken og sto i kø og
+lignende var det eneste. Men tar jeg en joint nå, kan det bli
+skikkelig gale. Er jeg helt alene, og går inn i meg selv og facer
+angsten, da kan det være meget behagelig. Men er jeg blant folk, så
+eskalerer sosial-angst / PTSD symptomene mine noe sinnsykt.
+
+Jeg har lagt røyken på hylla en god stund. En dag når jeg har jobbet
+nok med psyken min så er det mulig jeg begynner og nyte cannabis
+igjen. Blir unødvendig mye alkohol for å koble av når alt enn
+egentlig hadde trengt var litt cannabis.
