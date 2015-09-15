@@ -44,6 +44,10 @@ Utdrag fra: <http://old.normal.no/pht/pht-2002-01.pdf>
 
 * * *
 
+Normals blogg: [Ansvarlig cannabisbruk](http://blogg.normal.no/2008/10/ansvarlig-cannabisbruk/)
+
+* * *
+
 Anbefaler alle å bare slutte med en gang om du får kraftige angst-symptomer av cannabis. De kommer høyst sannsynlig bare til å bli værre hvis du fortsetter. Cannabis kan lindre angst i det korte løp, men kurerer ikke underliggende årsaker. Så blir å løpe fra problemet.
 
 Bruker du cannabis til å lindre mild til moderat angst, burde du styre unna de THC-høye variantene og heller gå for typer med 1-til-1 THC-CBD ratio. Godt mulig du kan få de ønskede effektene med kun CBD.
@@ -94,8 +98,5 @@ Mantra for å minske noia: Du ser ikke så stein ut som du føler deg.
 * * *
 
 Det er ikke tegn på svakhet og be om hjelp. Vi er flokkdyr; det er i vår natur.
-
-* * *
-
 
 * * *
