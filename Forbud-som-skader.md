@@ -1,6 +1,8 @@
 Forbud som skader
 =================
 
+**Hensikt:** Kartlegge og dokumentere skader og negative følger av cannabisforbudet.
+
 > Totalforbudet mot cannabis er umulig å håndheve. Mennesker vil alltid finne noe å ruse seg på. I forhold til det meste, er denne planten lite å mase med. Forbudet skaper et svart marked med mye snusk. Det øker arbeidsoppgavene i kontrollapparatet, til kampen mot cannabis trengs enda mer politi og fengselsplass. Det fører til mye dumt for dem som blir tatt. Straff er et onde som er ment slik. Det er fullt mulig at bruk av cannabis har skadevirkninger. Men det har også bruk av fengsel. Det er heller ikke særlig nyttig for deg, senere i livet, å ha vært straffet. Forholdet mellom borger og stat kan også ta skade. Det skaper ikke tiltro til myndigheter som slår så voldsomt ned på hva svært mange mener er en uskyldig rekreasjon. Forbudet her kan også svekke tiltroen til andre, og mer velbegrunnede forbud. — Nils Christie
 
 * * *
@@ -22,20 +24,16 @@ i 2014 ut med en [anbefaling om at stater avkriminaliserer eller
 legaliserer bruk av illegale
 rusmidler](http://www.drugpolicy.org/news/2014/07/world-health-organization-calls-drug-decriminalization-and-broad-drug-policy-reforms).
 
+
+## Historier
+
 Normal ønsker å dokumentere skader av forbudet, samt folks erfaring
 med hjelpe- og kontrollapparatet. Så har du lyst til å dele din
 historie er det et lite, men betydningsfullt bidrag.
 
-Ønsker du å dele din historie kan det gjøres på flere måter:
+**Hvordan bidra:** Send din (anonymiserte) historie til Normal via [e-post](mailto:post@normal.no) eller vår [anonyme chat](https://normal.no/prat/). Eller legg den til selv nederst på denne siden ([krever registrering](https://github.com/join)).
 
-* Send den til post@normal.no
-* eller send den til oss på [Facebook](https://www.facebook.com/NormalNorway)
-* eller [rediger denne siden direkte](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader/_edit) (minst jobb for oss!)
-* eller send den via anonym chat. TODO!
-
-TODO: Flytte de medisinske historiene til egen side.
-
-## Historier
+* * *
 
 ### På konkursens rand
 
