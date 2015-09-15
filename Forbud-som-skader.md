@@ -1,6 +1,3 @@
-Forbud som skader
-=================
-
 **Hensikt:** Kartlegge og dokumentere skader og negative følger av cannabisforbudet.
 
 > Totalforbudet mot cannabis er umulig å håndheve. Mennesker vil alltid finne noe å ruse seg på. I forhold til det meste, er denne planten lite å mase med. Forbudet skaper et svart marked med mye snusk. Det øker arbeidsoppgavene i kontrollapparatet, til kampen mot cannabis trengs enda mer politi og fengselsplass. Det fører til mye dumt for dem som blir tatt. Straff er et onde som er ment slik. Det er fullt mulig at bruk av cannabis har skadevirkninger. Men det har også bruk av fengsel. Det er heller ikke særlig nyttig for deg, senere i livet, å ha vært straffet. Forholdet mellom borger og stat kan også ta skade. Det skaper ikke tiltro til myndigheter som slår så voldsomt ned på hva svært mange mener er en uskyldig rekreasjon. Forbudet her kan også svekke tiltroen til andre, og mer velbegrunnede forbud. — Nils Christie
