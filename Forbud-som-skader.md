@@ -30,7 +30,9 @@ historie er det et lite, men betydningsfullt bidrag.
 
 **Hvordan bidra:** Send din (anonymiserte) historie til Normal via [e-post](mailto:post@normal.no) eller vår [anonyme chat](https://normal.no/prat/). Eller legg den til selv nederst på denne siden ([krever registrering](https://github.com/join)).
 
-Se også: [Historier fra medisinske brukere av cannabis](https://github.com/normalnorway/wiki/wiki/Historier-fra-medisinske-brukere)
+Se også: [Historier fra medisinske brukere av cannabis](https://github.com/normalnorway/wiki/wiki/Historier-fra-medisinske-brukere).
+
+[Klikk her for å generere tilfeldige navn](http://random-name-generator.info/).
 
 * * *
 
