@@ -1,12 +1,12 @@
 Hvorfor bruker du cannabis?
 ===========================
 
-Hva føler du at det gir deg? Hva føler du at det tar fra deg?
+Hva føler du det gir deg? Hva føler du det tar fra deg?
 
-Legg til din (anonymiserte) historie nederst på denne siden, eller
-send den til <post@normal.no>. Takk!
+[Gå direkte til historiene »](https://github.com/normalnorway/wiki/wiki/Hvorfor-bruker-mennesker-cannabis%3F#s%C3%A5-hvorfor-bruker-du-cannabis)
 
-[Hopp direkte til historiene.](https://github.com/normalnorway/wiki/wiki/Hvorfor-bruker-mennesker-cannabis%3F#s%C3%A5-hvorfor-bruker-du-cannabis)
+**Hvordan bidra:** Send din (anonymiserte) historie til Normal via [e-post](mailto:post@normal.no) eller vår [anonyme chat](https://normal.no/prat/). Eller legg den til selv nederst på denne siden ([krever registrering](https://github.com/join)).
+
 
 ## Moralsk vs umoralsk rus
 
