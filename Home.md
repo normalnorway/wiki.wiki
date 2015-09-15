@@ -1,7 +1,22 @@
-# Velkommen skal du være
+Normals wiki
+============
 
-Dette er wikien til [Normal](http://normal.no) – Norsk organisasjon for reform av marihuanalovgivningen.
+Dette er wikien til [Normal](http://normal.no) – Norsk organisasjon for reform av marihuanalovgivningen. Wikien er åpen for alle, så det er bare å bidra!
 
-Wikien er åpen for alle, så det er bare å bidra!
+**Merk:** Mange av artiklene er under utarbeiding.
 
 Klikk på «Pages» i menyen til høyre for å se innholdsfortegnelse.
+
+* * *
+
+### Utvalgte sider
+
+* [Forbud som skader](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader)
+* [Hvorfor bruker mennesker cannabis?](https://github.com/normalnorway/wiki/wiki/Hvorfor-bruker-mennesker-cannabis?)
+* [Historier fra medisinske brukere](https://github.com/normalnorway/wiki/wiki/Historier-fra-medisinske-brukere)
+
+### Disse trenger sårt litt pleie og kjærlighet
+
+* [En «overlevelsesguide» for cannabisbrukere](https://github.com/normalnorway/wiki/wiki/Hvordan-forholde-seg-til-politi-og-maktapparatet)
+* [Syntetisk cannabis](https://github.com/normalnorway/wiki/wiki/Syntetisk-THC)
+* [Medisinsk cannabis](https://github.com/normalnorway/wiki/wiki/Medisin)
