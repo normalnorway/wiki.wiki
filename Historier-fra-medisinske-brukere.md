@@ -1,5 +1,3 @@
-## Introduksjon
-
 Normal holder på å samle og dokumentere pasienthistorier. På denne
 siden ønsker vi å samle flest mulige (anonymiserte) historier fra
 brukere av medisinsk cannabis. Vi ønsker ikke bare historier om
@@ -14,20 +12,12 @@ pasienten og myndigheters ønsker og behov?
 
 Er du usikker på om historien din er relevant? Ja, den er det!
 
-## Hvordan dele sin historie?
+## Historier
 
-Ønsker du å dele din historie kan det gjøres på flere måter:
-
-* send den til post@normal.no
-* eller send den til oss på [Facebook](https://www.facebook.com/NormalNorway)
-* eller rediger denne siden direkte (du må registrere en konto)
-* eller send den via anonym chat. TODO
+**Hvordan bidra:** Send din (anonymiserte) historie til Normal via [e-post](mailto:post@normal.no) eller vår [anonyme chat](https://normal.no/prat/). Eller legg den til selv nederst på denne siden ([krever registrering](https://github.com/join)).
 
 Har du ingen historier selv, men kjenner noen som kanskje har det?
 Send dem en lenke til denne siden da vel. Takk!
-
-
-## Historier
 
 ### Cannabis fjerner de værste smertene
 
