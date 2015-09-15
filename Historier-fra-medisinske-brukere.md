@@ -19,6 +19,10 @@ Er du usikker på om historien din er relevant? Ja, den er det!
 Har du ingen historier selv, men kjenner noen som kanskje har det?
 Send dem en lenke til denne siden da vel. Takk!
 
+[Klikk her for å generere tilfeldige navn](http://random-name-generator.info/).
+
+***
+
 ### Cannabis fjerner de værste smertene
 
 Jeg er så glad for at jeg etter en fæl ulykke – som nesten drepte
