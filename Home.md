@@ -12,7 +12,7 @@ Klikk på «Pages» i menyen til høyre for å se innholdsfortegnelse.
 ### Utvalgte sider
 
 * [Forbud som skader](https://github.com/normalnorway/wiki/wiki/Forbud-som-skader)
-* [Hvorfor bruker mennesker cannabis?](https://github.com/normalnorway/wiki/wiki/Hvorfor-bruker-mennesker-cannabis?)
+* [Hvorfor bruker mennesker cannabis?](https://github.com/normalnorway/wiki/wiki/Hvorfor-bruker-mennesker-cannabis%3F)
 * [Historier fra medisinske brukere](https://github.com/normalnorway/wiki/wiki/Historier-fra-medisinske-brukere)
 * [Skadereduksjon](https://github.com/normalnorway/wiki/wiki/Skadereduksjon)
 
