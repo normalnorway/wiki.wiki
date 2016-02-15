@@ -198,3 +198,20 @@ situasjon, men alle dens bestanddeler har vi hørt minst én gang,
 ofte mange. Vi lover det er mange som kjenner seg igjen i det som
 fortelles. Dette er menneskene som må lide for politiets kunstig
 høye oppklaringsprosent.
+
+
+* * *
+
+### Straffet for ærlighet
+
+Jeg har tidligere hatt problemer med rus, men jeg har aldri kjørt
+i ruset tilstand. Men siden jeg var ærlig og søkte om hjelp ble jeg
+straffet med beslag av førerkort, noe som tok fra meg mine
+jobbmuligheter.
+
+Jeg har hatt dispensansjon i et år nå, og fikk det i 2 nye år mot at jeg
+fortsetter å levere urinprøver hos fastlege. Jeg føler at jeg har fulgt
+opp mitt ansvar til helsemyndighetene og at dette begynner å føles som
+forfølgelse.
+
+– *Roger*
