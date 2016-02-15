@@ -76,7 +76,7 @@ forsvinner. Oppgi gjerne sånn ca hvor i landet du kommer fra.
 
 [Klikk her for å generere tilfeldige navn](http://random-name-generator.info/).
 
-***
+* * *
 
 ### Richard, Oslo
 
@@ -106,7 +106,7 @@ hvorfor det er noe jeg skal være foruten. Til dags dato har ingen klart
 Merk: Man skal være forsiktig hvis man bruker cannabis for å lindre
 mentalt ubehag. Det kan slå begge veier.
 
-***
+* * *
 
 ### Adam, Vestlending
 
@@ -141,7 +141,7 @@ Dette er ikke mennesker. Dette er psykopater. Og vi lar oss
 kontrollere. En youtuber oppsummerte det slik: "The government don't
 have any power, they have our obedience!".
 
-***
+* * *
 
 ### Alfred, Sør-Norge
 
@@ -155,19 +155,19 @@ når det er riktig strain, vel å merke. Det er stor forskjell på
 cannabis og cannabis, og den tunge sofa-hasjen som er foretrukken
 vare hos så mange er dårlig egnet til formålet.
 
-***
+* * *
 
 ### Kristoffer
 
 Det fjerner stress og uro slik at jeg slipper å ta sovetableter når jeg røyker om kvelden.
 
-***
+* * *
 
 ### Rudolph, Vestlandet
 
 Hvorfor: Ikke fordi jeg liker det, for det gjør jeg ikke. Men, fordi jeg liker alternativet (og bivirkningene av det) ennå mindre.
 
-***
+* * *
 
 ### Jorge
 
@@ -177,7 +177,7 @@ lei av alkohol og dagen derpå. Jeg vet at cannabis kan forverre
 depresjoner og angst, men akkurat sånn som situasjonen i livet mitt
 er akkurat nå så spiller ikke det noen rolle.
 
-***
+* * *
 
 ### Elisa
 
@@ -192,3 +192,18 @@ Jeg har lagt røyken på hylla en god stund. En dag når jeg har jobbet
 nok med psyken min så er det mulig jeg begynner og nyte cannabis
 igjen. Blir unødvendig mye alkohol for å koble av når alt enn
 egentlig hadde trengt var litt cannabis.
+
+* * *
+
+### Yvonne
+
+Jeg har diagnosene bipolar, ADD og PTSD. Cannabis gir meg et bedre liv!
+
+Kan ikke huske sist jeg sov godt før jeg begynte å bruke cannabis
+regelmessig. På det verste var jeg heldig om jeg fikk 2-3 timer søvn.
+Med så lite søvn over lengre tid ble verden plutselig helt rar, lyder
+ble i ekko. Og jeg begynte etterhvert å lure på hvem jeg var eller hvor
+jeg befant meg.
+
+Etter jeg begynte røyke cannabis, har jeg slutta på 13-14 medisiner som
+jeg før tok daglig.
