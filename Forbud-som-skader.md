@@ -209,7 +209,7 @@ i ruset tilstand. Men siden jeg var ærlig og søkte om hjelp ble jeg
 straffet med beslag av førerkort, noe som tok fra meg mine
 jobbmuligheter.
 
-Jeg har hatt dispensansjon i et år nå, og fikk det i 2 nye år mot at jeg
+Jeg har hatt dispensansjon i ett år nå, og fikk det i to nye år mot at jeg
 fortsetter å levere urinprøver hos fastlege. Jeg føler at jeg har fulgt
 opp mitt ansvar til helsemyndighetene og at dette begynner å føles som
 forfølgelse.
