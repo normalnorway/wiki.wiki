@@ -47,7 +47,9 @@ tilstand. Firmaet mitt er nå på konkursens rand!
 
 *– Robin*
 
-***
+* * *
+
+### Håndjern og en natt på glattcelle
 
 Jeg ble tatt for å røyke en joint i gresset med en venninne, langt
 unna folk og satt i grunn i fred og ro. Resultatet var å bli ilagt
@@ -57,7 +59,7 @@ av førerkortet i ett år med krav om rene urinprøver hver måned det
 
 Bærum, 2014.
 
-***
+* * *
 
 ### Mistet lappen, stigmatisert og deprimert
 
@@ -83,7 +85,7 @@ konstant beruset i en to ukers periode. Ikke nok med at jeg begynte
 Rundt juletider jobbet jeg mye med meg selv, jeg kuttet ut hasj i en
 lang periode og endelig er hverken rus eller depresjon et problem.
 
-***
+* * *
 
 ### En cannabisbrukers bekjennelse
 
@@ -94,31 +96,31 @@ Innen jeg fylte tyve år hadde jeg fått et veldig negativt forhold til psykiatr
 Les hele historien her:
 http://blogg.normal.no/2014/04/en-cannabisbrukers-bekjennelse/
 
-***
+* * *
 
 ### Føler jeg ikke blir tatt hensyn til i møte med psykiatrien.
 
 Rappet fra denne tråden på Norsk Freak Forum:
 http://freak.no/forum/showthread.php?t=279725
 
-... Det jeg angrer skikkelig på i møtet med psykiatrien var at jeg nevnte bruk av cannabis tidligere. ...
+… Det jeg angrer skikkelig på i møtet med psykiatrien var at jeg nevnte bruk av cannabis tidligere. …
 
-***
+* * *
 
 ### Bekymringssamtale angående bruk av cannabis
 
 Rappet fra Ung.no: http://www.ung.no/oss/politi/90452.html
 
-... Mistanken kom jo av at navnet mitt har blitt nevnt av en bekjent, for alt de vet så kan det jo bare være et tomt rykte. Hvis jeg nekter å skrive under på avtalen om urintesting fordi jeg mener at grunnen er ikke skjellig, at de rett og slett ikke kan kreve urintesting basert på rykter. Kan de da utføre en tvungen prøve med tillatelse fra en jurist? ...
+… Mistanken kom jo av at navnet mitt har blitt nevnt av en bekjent, for alt de vet så kan det jo bare være et tomt rykte. Hvis jeg nekter å skrive under på avtalen om urintesting fordi jeg mener at grunnen er ikke skjellig, at de rett og slett ikke kan kreve urintesting basert på rykter. Kan de da utføre en tvungen prøve med tillatelse fra en jurist? …
 
-***
+* * *
 
 ### Tomas, Vestlandet
 
 Utrolig feilslått politikk, jeg hadde ikke problemer etter å ha røykt
 i 25 år, før jeg møtte politi og POD (politidirektoratet, red. anm.).
 
-***
+* * *
 
 ### Ærlig vordende mor truet med tvangsinnleggelse
 
@@ -126,7 +128,7 @@ Var såpass ærlig da jeg ble gravid. å si til jordmor at jeg hadde røykt hasj
 
 Kilde: http://www.klikk.no/forum/dinbaby/index.php/topic/9331317-l%C3%B8rdagsnarkomani/#entry139630605
 
-***
+* * *
 
 ### Fratatt samværsrett med barn
 
@@ -134,7 +136,7 @@ Kilde: http://www.klikk.no/forum/dinbaby/index.php/topic/9331317-l%C3%B8rdagsnar
 
 Kilde: [forskning.no – Lørdagsnarkomane](http://forskning.no/alkohol-og-narkotika-sosialantropologi/2008/02/lordagsnarkomane)
 
-***
+* * *
 
 ### Sosiale konsekvenser av et hasjforbud
 
