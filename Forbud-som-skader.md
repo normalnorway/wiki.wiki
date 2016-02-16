@@ -55,7 +55,7 @@ Jeg ble tatt for å røyke en joint i gresset med en venninne, langt
 unna folk og satt i grunn i fred og ro. Resultatet var å bli ilagt
 håndjern, en natt på glattcelle, forelegg på 3500kr og inndragelse
 av førerkortet i ett år med krav om rene urinprøver hver måned det
-året som jeg må betale for i tillegg. 
+året som jeg må betale for i tillegg.
 
 Bærum, 2014.
 
@@ -68,7 +68,7 @@ de viktigste målene jeg hadde oppnådd i mitt liv. Når jeg ble tatt
 i full offentlighet begynte ryktene å gå i min lille by, noe som
 brøt meg kraftig ned. I tillegg mistet jeg noe av det viktigste jeg
 har fått til i hele mitt liv og summen av hele saken førte til en
-langvarig depresjon. 
+langvarig depresjon.
 
 En lang periode hadde jeg ikke motivasjon til å stå opp og komme meg
 på skolen, dette ødela også karakterene mine for første termin og om
@@ -215,3 +215,37 @@ opp mitt ansvar til helsemyndighetene og at dette begynner å føles som
 forfølgelse.
 
 – *Roger*
+
+
+* * *
+
+
+### Prikkfri sjåfør mister lappen og fremtidutsiktene
+
+I sommer ble jeg satt på Ritalin, det gikk veldig dårlig! Jeg ble helt
+ødelagt og gjorde mye dumt, før jeg til slutt ble lagt inn. I denne
+perioden hadde jeg også en razzia av politiet, der de fant noen
+cannabisfrø og litt utstyr for cannabisbruk.
+
+Da jeg endelig hadde fått stabla livet mitt på beina etter
+Ritalin-fiaskoen, kom det brev fra politiet om at de vurderer å ta
+førerkortet mitt.
+
+Jeg hadde nå begynt å jobbe etter fire år utenfor arbeidslivet og hadde
+nettopp skrevet kontrakt. Jeg var helt rusfri på det tidspunktet, og
+tilbød meg å bevise det så jeg skulle slippe å miste jobb og levebrød.
+Men de var nådeløse og sendte saken inn til fylkeslegen. Og der sto det
+at jeg hadde testet positivt på cannabis i sommer, som da var 3 måneder
+tidligere. Så jeg mista lappen, mista jobben og er nå tilbake på NAV med
+ennå dårligere muligheter.
+
+Transporten er eneste jobb jeg har fungert godt i over tid. Så nå har
+jeg og NAV ingen ting og jobbe mot lenger. Jeg syns det er så jævlig
+råtten og dårlig gjort! Jeg har prikkfritt førerkort – jeg har ikke en
+parkeringsbot engang. Jeg har levd på veien i noen år, og har masse
+erfaring som sjåfør. Ikke en enste gang har jeg blitt tatt for noe.
+
+Og på grunn av at jeg testa positivt på én urin prøve for mange måneder
+siden så sender de meg rett på NAV og kø for uføretrygd. Heia Norge!
+
+– *Myra*
