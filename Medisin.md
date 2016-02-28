@@ -2,7 +2,7 @@
 
 [Medisinsk cannabis: Strategi og oppgaver](https://github.com/normalnorway/wiki/wiki/Medisinsk-cannabis:-Strategi-og-oppgaver)
 
-[Mulig plan for hvordan crowdfunde lobbyister](https://github.com/normalnorway/wiki/wiki/Crowdfunde-lobbyisme)
+[Mulig plan for hvordan crowdfunde lobbyister](https://github.com/normalnorway/wiki-intern/wiki/Crowdfunde-lobbyisme)
 
 
 ## Facebook
