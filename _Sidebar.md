@@ -1,8 +1,7 @@
-Dette er Wikien til Normal – Norsk organisasjon for reform av
-marihuana-lovgivningen. Wikien er åpen for alle.
+Dette er Wikien til Normal Norge – Norsk organisasjon for reform av marihuana-lovgivningen. Wikien er åpen for alle.
 
 Telefon: 993 25 961  
-E-post: <post@normal.no>
+E-post: <post@normalnorge.no>
 
-[Om Normal](http://normal.no/om-normal/) –
-[Normals ledelse](http://normal.no/om-normal/ledelsen/)
+[Om Normal](http://normalnorge.no/om-normal/) –
+[Normals ledelse](http://normalnorge.no/normals-ledelse/)
