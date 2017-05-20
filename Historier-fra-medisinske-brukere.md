@@ -14,7 +14,7 @@ Er du usikker på om historien din er relevant? Ja, den er det!
 
 ## Historier
 
-**Hvordan bidra:** Send din (anonymiserte) historie til Normal via [e-post](mailto:post@normal.no) eller vår [anonyme chat](https://normal.no/prat/). Eller legg den til selv nederst på denne siden ([krever registrering](https://github.com/join)).
+**Hvordan bidra:** Send din (anonymiserte) historie til Normal via [e-post](mailto:post@normal.no) ~~eller vår anonyme chat~~. Eller legg den til selv nederst på denne siden ([krever registrering](https://github.com/join)).
 
 Har du ingen historier selv, men kjenner noen som kanskje har det?
 Send dem en lenke til denne siden da vel. Takk!
