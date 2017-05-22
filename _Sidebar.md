@@ -3,5 +3,5 @@ Dette er Wikien til Normal Norge – Norsk organisasjon for reform av marihuana-
 Telefon: 92 33 27 27  
 E-post: <post@normalnorge.no>
 
-[Om Normal](http://normalnorge.no/om-normal/) –
-[Normals ledelse](http://normalnorge.no/normals-ledelse/)
+[Om Normal](https://normalnorge.no/om-normal/) –
+[Normals ledelse](https://normalnorge.no/normals-ledelse/)
