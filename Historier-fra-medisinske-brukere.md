@@ -114,3 +114,28 @@ Jeg vil hjelpe å få Norge på rett spor!
 *– Leslie*
 
 ***
+
+### Cannabis gjør at jeg kommer meg på jobb hver dag
+
+Jeg er tidlig i 20-årene og jobber som mekaniker. Jeg har slitt med
+depresjoner, angst og traumer rundt 5 år. Jeg har også ADHD og har gått
+på medisiner tidligere. Medisinene har gjort ting verre eller ikke
+fungert i det hele tatt. Det har vært vanskelig for meg å fullføre
+utdanning (men jeg har klart det), og jeg har også slitt med å få meg
+jobb.
+
+Jeg prøve cannabis for første gang for ca to år siden og begynte å bruke
+det fast for ca ett år siden. Jeg har slitt mye med sinneanfall,
+selvskading, selvmordsforsøk, o.l. Etter jeg begynte å bruke cannabis
+fast så har jeg ikke sett noe til dette. Jeg følt meg mye mer balansert,
+jeg klarer å slappe av og har klart å sette mye på plass inni hodet
+mitt. Jeg har fungert mye bedre i samfunnet og jeg klarer nå å komme meg på
+jobb hver dag – noe jeg har hatt store problemer med tidligere. Jeg
+sliter ikke lengre med depresjoner, og angsten har blitt mye bedre. Jeg
+kan si at jeg har blitt frisk etter ett år med fast bruk av cannabis. Ett år
+med cannabis har hjulpet meg mye mer enn fem år med flere psykologer og
+medisiner.
+
+*– Timmy*
+
+***
