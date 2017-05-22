@@ -2,6 +2,8 @@
 
 > Totalforbudet mot cannabis er umulig å håndheve. Mennesker vil alltid finne noe å ruse seg på. I forhold til det meste, er denne planten lite å mase med. Forbudet skaper et svart marked med mye snusk. Det øker arbeidsoppgavene i kontrollapparatet, til kampen mot cannabis trengs enda mer politi og fengselsplass. Det fører til mye dumt for dem som blir tatt. Straff er et onde som er ment slik. Det er fullt mulig at bruk av cannabis har skadevirkninger. Men det har også bruk av fengsel. Det er heller ikke særlig nyttig for deg, senere i livet, å ha vært straffet. Forholdet mellom borger og stat kan også ta skade. Det skaper ikke tiltro til myndigheter som slår så voldsomt ned på hva svært mange mener er en uskyldig rekreasjon. Forbudet her kan også svekke tiltroen til andre, og mer velbegrunnede forbud. — Nils Christie
 
+*Hvil i fred Nils Christie – vi savner deg!*
+
 * * *
 
 Det er forsket mye på skadene av cannabisbruk de siste 60 år og de
@@ -28,7 +30,7 @@ Normal ønsker å dokumentere skader av forbudet, samt folks erfaring
 med hjelpe- og kontrollapparatet. Så har du lyst til å dele din
 historie er det et lite, men betydningsfullt bidrag.
 
-**Hvordan bidra:** Send din (anonymiserte) historie til Normal via [e-post](mailto:post@normal.no) eller vår [anonyme chat](https://normal.no/prat/). Eller legg den til selv nederst på denne siden ([krever registrering](https://github.com/join)).
+**Hvordan bidra:** Send din (anonymiserte) historie til Normal via [e-post](mailto:post@normalnorge.no) ~~eller vår anonyme chat~~. Eller legg den til selv nederst på denne siden ([krever registrering](https://github.com/join)).
 
 Se også: [Historier fra medisinske brukere av cannabis](https://github.com/normalnorway/wiki/wiki/Historier-fra-medisinske-brukere).
 
