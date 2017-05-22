@@ -1,7 +1,7 @@
 Normals wiki
 ============
 
-Dette er wikien til [Normal Norge](http://normalnorge.no) – Norsk organisasjon for reform av marihuanalovgivningen. Wikien er åpen for alle, så det er bare å bidra!
+Dette er wikien til [Normal Norge](https://normalnorge.no) – Norsk organisasjon for reform av marihuanalovgivningen. Wikien er åpen for alle, så det er bare å bidra!
 
 **Merk:** Mange av artiklene er under utarbeiding.
 
