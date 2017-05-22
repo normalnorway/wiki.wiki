@@ -40,11 +40,11 @@ Noen vil kunne ha gleder av denne type rus. Andre vil jevnlig møte
 sorger. De bør slutte. Hjelpes til det, eller hjelpe seg selv.
 Slike tanker er tungt å drøfte i et totalforbudsmiljø.
 
-Utdrag fra: <http://old.normal.no/pht/pht-2002-01.pdf>
+~~Utdrag fra: <http://old.normal.no/pht/pht-2002-01.pdf>~~
 
 * * *
 
-Normals blogg: [Ansvarlig cannabisbruk](http://blogg.normal.no/2008/10/ansvarlig-cannabisbruk/)
+Normals blogg: [Ansvarlig cannabisbruk](https://normalnorge.no/blogg/2008/10/01/ansvarlig-cannabisbruk/)
 
 * * *
 
@@ -75,7 +75,7 @@ Forbudet fører til mer helseskadelige produkter. Jamfør alkohol og metanol-far
 
 Syntetisk THC har krevd sitt første offer i Norge. Syntetisk THC er produkter drevet frem av forbudet. Forstudie peker på at over 90% av brukere foretrekker naturlig cannabis fremfor den syntetiske.
 
-Les mer i [Normals blogg](http://blogg.normal.no/2013/03/syntetiske-cannabinoider/).
+Les mer i [Normal sin blogg](https://normalnorge.no/blogg/2013/03/syntetiske-cannabinoider/).
 
 * * *
 
