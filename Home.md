@@ -5,7 +5,7 @@ Dette er wikien til [Normal Norge](http://normalnorge.no) – Norsk organisasjon
 
 **Merk:** Mange av artiklene er under utarbeiding.
 
-Klikk på «Pages» i menyen til høyre for å se innholdsfortegnelse.
+Klikk på «Pages» i menyen til høyre for å se innholdsfortegnelsen.
 
 * * *
 
