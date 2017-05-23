@@ -55,7 +55,7 @@ tilstand. Firmaet mitt er nå på konkursens rand!
 
 Jeg ble tatt for å røyke en joint i gresset med en venninne, langt
 unna folk og satt i grunn i fred og ro. Resultatet var å bli ilagt
-håndjern, en natt på glattcelle, forelegg på 3500kr og inndragelse
+håndjern, en natt på glattcelle, forelegg på kr 3500 og inndragelse
 av førerkortet i ett år med krav om rene urinprøver hver måned det
 året som jeg må betale for i tillegg.
 
@@ -75,7 +75,7 @@ langvarig depresjon.
 En lang periode hadde jeg ikke motivasjon til å stå opp og komme meg
 på skolen, dette ødela også karakterene mine for første termin og om
 jeg faktisk får karaktergrunnlag i alle fag er usikkert. Dette er
-også svært tungt siden jeg helt siden 9 klasse har hatt et ønske.
+også svært tungt siden jeg helt siden 9. klasse har hatt et ønske.
 Å komme meg på høyskole.
 
 Ikke nok med at jeg ble deprimert, men om dette skal være et
@@ -148,46 +148,46 @@ i forhold til skaden de forsøker å forhindre.**
 *Her følger en fiktiv historie basert på reelle historier fortalt til
 Normal. En historie om hvordan en person – som kunne vært din nabo
 eller en i familien – kan bli behandlet i den alt-omsluttende kampen
-mot narkotikadjevelen.*
+mot narkotika.*
 
 Mann 34 år, gift m/ 2 barn, fast jobb som regnskapsfører. Har røkt
 hasj minst én gang i uka siden 18-års alder; en sjelden gang har han
 tatt en stripe amfetamin eller kokain, så sjeldent at det går år
 i mellom hver gang. Han er hos byens «offisielle» hasj-pusher. På
 vei ut døra blir han møtt av 7-8 politifolk i uniform, med hjelmer
-og skjold, og gjerne 2-3 sivilkledde politi. Han blir brutalt kasta
-i bakken, der ute på gata blir han ransaket og delvis strippet,
-politiet finner 10 gram hasj. Regnskapsføreren blir kastet på
+og skjold, og 2-3 sivilkledde politi. Han blir brutalt kasta
+i bakken. Der ute på gata blir han ransaket og delvis strippet.
+Politiet finner 10 gram hasj. Regnskapsføreren blir kastet på
 glattcelle, politiet tar husnøkler og smarttelefon.
 
-Politiet låser opp døra hjemme hos mannen. Kona og barna er hjemme,
+Politiet låser opp døra hjemme hos mannen. Kona og barna er hjemme, og
 barna på to og fem år er på vei i seng. Inn låser det seg 4-5
 politifolk; utenfor står to uniformerte politibiler. Barnevernet
 blir tilkalt. Barna blir satt i beredskapshjem. Politiet har også
-nøkler til arbeidsplassen din, men de venter til alle kollegene er
+nøkler til arbeidsplassen, men de venter til alle kollegene er
 på plass før de dukker opp fult uniformerte på arbeidsplassen for
 å ødelegge arbeidsforholdet til den uheldige regnskapsføreren.
 
 Alt dette foregår mens mannen sitter i avhør med en blanding av
 David Caruso (CSI) og Hermansen i Olsenbanden. Avhører deg og prøver
 ofte å få deg til å tyste. Helst bli informant, og ofte skremmer de
-med at han aldri får se barna sine igjen; med mindre han
+med at man aldri får se barna sine igjen; med mindre man
 samarbeider med politiet, så klart. Maktmiddelet: Politiet kan velge
 hvilken informasjon de gir Barnevernet. Hvis han ikke samarbeider
-(les: «tyster») da gir de gjerne informasjon til Barnevernet som er
-negativ. Kona kan få tilbake barna kun hvis hun velger og ikke ha
+(les: «tyster») da gir de gjerne informasjon til Barnevernet.
+Kona kan få tilbake barna kun hvis hun velger og ikke ha
 kontakt med sin mann – barnas far! Mannen mister jobben som
 regnskapsfører, og statistisk sett kommer han heller ikke til å få
 jobb som det i fremtiden heller.
 
 Utfallet av dette kan bli mange. Ett ekstremt ytterpunkt er
 selvmord! Tapet av familie, jobb, og sosialt nettverk, samt
-stigmatiseringen og generaliseringen fra samfunnet kan bli for stor til
-å leve med.
+stigmatiseringen og generaliseringen fra samfunnet kan bli
+for stor til å leve med.
 
 Eller så gir han opp, taler sin sak siden han nå er dømt og stempla
 som narkoman av samfunnet. I retten blir han kanskje idømt en
-overkommelig bot samt en betinget dom. Den straffen er som ett klask
+overkommelig bot samt en betinget dom. Den straffen er som et dask
 på hånda i forhold til den «sosiale» straffen.
 
 Mange går da den korte veien til andre som er sosialt utstøtt. Der
@@ -196,9 +196,9 @@ finner man hos andre som har opplevd det samme – ikke hos resten av
 samfunnet. Rusbruk døyver skammen og sorgen over det tapte.
 
 Og slik kan vi fortsette i det uendelige. Akkurat dette var en oppdiktet
-situasjon, men alle dens bestanddeler har vi hørt minst én gang,
-ofte mange. Vi lover det er mange som kjenner seg igjen i det som
-fortelles. Dette er menneskene som må lide for politiets kunstig
+situasjon, men alle dens bestanddeler har vi hørt minst én gang –
+ofte mange. Vi kan garantere det er mange som kjenner seg igjen i det
+som fortelles. Dette er menneskene som må lide for politiets kunstig
 høye oppklaringsprosent.
 
 
@@ -211,7 +211,7 @@ i ruset tilstand. Men siden jeg var ærlig og søkte om hjelp ble jeg
 straffet med beslag av førerkort, noe som tok fra meg mine
 jobbmuligheter.
 
-Jeg har hatt dispensansjon i ett år nå, og fikk det i to nye år mot at jeg
+Jeg har hatt dispensasjon i ett år nå, og fikk det i to nye år mot at jeg
 fortsetter å levere urinprøver hos fastlege. Jeg føler at jeg har fulgt
 opp mitt ansvar til helsemyndighetene og at dette begynner å føles som
 forfølgelse.
@@ -224,7 +224,7 @@ forfølgelse.
 
 ### Prikkfri sjåfør mister lappen og fremtidutsiktene
 
-I sommer ble jeg satt på Ritalin, det gikk veldig dårlig! Jeg ble helt
+I sommer ble jeg satt på Ritalin. Det gikk veldig dårlig! Jeg ble helt
 ødelagt og gjorde mye dumt, før jeg til slutt ble lagt inn. I denne
 perioden hadde jeg også en razzia av politiet, der de fant noen
 cannabisfrø og litt utstyr for cannabisbruk.
