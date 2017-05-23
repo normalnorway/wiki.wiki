@@ -48,7 +48,17 @@ Normals blogg: [Ansvarlig cannabisbruk](https://normalnorge.no/blogg/2008/10/01/
 
 * * *
 
-Anbefaler alle å bare slutte med en gang om du får kraftige angst-symptomer av cannabis. De kommer høyst sannsynlig bare til å bli værre hvis du fortsetter. Cannabis kan lindre angst i det korte løp, men kurerer ikke underliggende årsaker. Så blir å løpe fra problemet.
+Har du mental sykdom i familien har du forøyet risiko for å selv utvikle slike lidelser ved cannabisbruk. Gjelder nok spesielt ungdom.
+
+* * *
+
+Du har mye å vinne på å vente til du blir 18-20 – eller gjerne godt voksen – før du prøver cannabis. Hjernen er ikke helt ferdig utviklet før man er rundt 24 år.
+
+De som utvikler problematisk bruker starter ofte i ung alder med et veldig høyt og ukritisk forbruk.
+
+* * *
+
+Anbefaler alle og slutte med cannabis med en gang om man opplever kraftige angst-symptomer. De kommer høyst sannsynlig bare til å bli værre hvis du fortsetter. Cannabis kan lindre angst i det korte løp, men kurerer ikke underliggende årsaker. Så de blir som å løpe fra problemet.
 
 Bruker du cannabis til å lindre mild til moderat angst, burde du styre unna de THC-høye variantene og heller gå for typer med 1-til-1 THC-CBD ratio. Godt mulig du kan få de ønskede effektene med kun CBD.
 
@@ -83,20 +93,14 @@ Hasj (cannabis-harpiks) er relativt *hard* i romtemperatur. Men at hasjen er myk
 
 * * *
 
-Har du mental sykdom i familien har du forøyet risiko for å selv utvikle slike lidelser ved cannabisbruk. Gjelder nok spesielt ungdom.
-
-* * *
-
-Du har mye å vinne på å vente til du blir 18-20 – eller gjerne godt voksen – før du prøver cannabis. Hjernen er ikke helt ferdig utviklet før man er rundt 24 år.
-
-De som utvikler problematisk bruker starter ofte i ung alder med et veldig høyt og ukritisk forbruk.
-
-* * *
-
 Mantra for å minske noia: Du ser ikke så stein ut som du føler deg.
 
 * * *
 
-Det er ikke tegn på svakhet og be om hjelp. Vi er flokkdyr; det er i vår natur.
+Det er ikke tegn på svakhet og be om hjelp; snarere tvert om. Vi er flokkdyr og avhengig av hverandre.
+
+* * *
+
+Husk: THC fremmer paranoid tankegang. Det er lett å glemme når man røyker daglig.
 
 * * *
