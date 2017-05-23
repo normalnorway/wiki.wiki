@@ -23,6 +23,7 @@ i 2014 ut med en [anbefaling om at stater avkriminaliserer eller
 legaliserer bruk av illegale
 rusmidler](http://www.drugpolicy.org/news/2014/07/world-health-organization-calls-drug-decriminalization-and-broad-drug-policy-reforms).
 
+Normals nettside: [Negative konsekvenser av forbudet](https://normalnorge.no/forbudsskader/)
 
 ## Historier
 
