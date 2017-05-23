@@ -46,6 +46,8 @@ Slike tanker er tungt å drøfte i et totalforbudsmiljø.
 
 Normals blogg: [Ansvarlig cannabisbruk](https://normalnorge.no/blogg/2008/10/01/ansvarlig-cannabisbruk/)
 
+Normals nettside: [Ansvarlig bruk og skadereduksjon](https://normalnorge.no/ansvarligbruk/)
+
 * * *
 
 Har du mental sykdom i familien har du forøyet risiko for å selv utvikle slike lidelser ved cannabisbruk. Gjelder nok spesielt ungdom.
